@@ -68,6 +68,13 @@
         "reason": "prepared",
         "sources_failed": 0
       }
+    },
+    "13": {
+      "domain": "robotics",
+      "cutoff": "2026-11-29T13:00:00+08:00",
+      "finished_at": "2026-11-29T13:12:11.013117+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
