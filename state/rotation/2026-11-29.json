@@ -139,9 +139,9 @@
     "17": {
       "domain": "evaluation",
       "cutoff": "2026-11-29T17:00:00+08:00",
-      "finished_at": "2026-11-29T17:12:11.746446+08:00",
+      "finished_at": "2026-11-29T17:42:20.363023+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
