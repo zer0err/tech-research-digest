@@ -5,9 +5,69 @@
     "09": {
       "domain": "multimodal",
       "cutoff": "2026-11-29T09:00:00+08:00",
-      "finished_at": "2026-11-29T09:12:09.519715+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-11-29T10:12:09.732547+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "multimodal",
+        "title": "多模态生成与交互",
+        "report": "## 本期结论\n1. **EEG Moments Dataset (EMD) 为动态视觉事件研究提供了高时间分辨率的脑电数据**，其 128 通道 EEG 与眼动记录能够捕捉 3 秒自然视频的时间对应信息，并通过脑编码模型揭示丰富的表征内容[1]。  \n2. **AnyCam 通过“anchor object”方式重构相机，实现了尺度感知且视角完整的相机控制**，并在多摄像头视频与静态场景数据上训练的扩散模型在视角控制与视觉质量上优于现有方法[3]。  \n3. **多模态音视语音识别（AVSR）仍以传统判别模型为主，LLM 相关系统尚处于探索阶段**，现有综述指出直接使用 LLM 作为解码器的研究仍处于早期，缺乏大规模评估与直接 AVSR 证据[2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 提供 1,102 条 3 秒自然视频的 128 通道 EEG 与眼动数据，配合 BOLD Moments Dataset (BMD) | 6 名受试者、中心注视、原始与预处理数据公开 | EEG 对刺激信息编码良好，时间上与视频同步，脑编码模型揭示多维表征[1] | 仅 6 名受试者，未报告统计显著性或跨人群泛化；证据等级 A | 为动态视觉事件的神经机制研究提供可复现的数据集，可用于多模态脑-视觉模型训练 |\n| [3] | 通过 anchor‑object 重构相机，实现尺度感知的相机控制；提出 H‑Concat 布局的扩散模型 | 训练于多摄像头视频与静态场景的像素对齐 anchor 渲染；AnyCam‑AR 为流式少步生成器[3] | 在多数据集与轨迹上实验显示在相机控制与视觉质量上优于现有方法[3] | 仅在实验室数据集上评估，缺乏真实世界多样性；未公开模型权重；证据等级 A | 可直接用于需要实时相机控制的视频生成与增强，适合低延迟应用 |\n| [2] | 系统综述 AVSR 发展，区分 LLM 直接解码器与后处理等子领域 | 综述多类数据集、监督/自监督/半监督方法，强调多模态表征、时序建模与融合[2] | 综述未给出新实验，仅引用已有工作；对 LLM 直接解码器的评估有限[2] | 综述性质，缺乏新实验数据；证据等级 B | 为 AVSR 研究者提供技术路线图与评估框架，提示 LLM 方向仍需实证验证 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 EMD 进行跨受试者一致性分析，评估 6 名受试者数据的可重复性；  \n  - 在 AnyCam 上部署 AnyCam‑AR 进行实时相机控制测试，测量延迟与视觉质量；  \n  - 选取公开 AVSR 数据集，比较传统判别模型与 LLM‑decoder 方案的识别准确率与鲁棒性。  \n- **落地评估**  \n  - 在医疗影像或安全监控场景中，使用 EMD 训练脑-视觉模型，评估其对动态事件的预测能力；  \n  - 在 VR/AR 设备上集成 AnyCam‑AR，评估用户体验与渲染质量；  \n  - 在噪声环境下部署 AVSR 系统，比较 LLM‑decoder 与传统解码器在实时性与错误率上的差异。  \n- **后续跟踪指标**  \n  - EMD：受试者数量、跨人群一致性系数、脑编码模型的解释度；  \n  - AnyCam：相机控制误差、帧率、用户满意度评分；  \n  - AVSR：WER（词错误率）、实时性指标、对不同噪声水平的鲁棒性曲线。\n\n## 参考资料\n1. A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing – https://doi.org/10.1038/s41597-026-08751-6  \n2. Multimodal Audio-Visual Speech Recognition in the Era of Large Language Models: A Comprehensive Review, Challenges, and Future Prospects – https://doi.org/10.1007/s12559-026-10682-8  \n3. AnyCam: Anything Can Represent Camera for Video Generation – https://arxiv.org/abs/2611.34944",
+        "items": [
+          {
+            "uid": "97fdb6c4914c713b4fc2e019",
+            "title": "A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing",
+            "url": "https://doi.org/10.1038/s41597-026-08751-6",
+            "published": "2026-11-27T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Multimodal",
+            "kind": "research",
+            "doi": "10.1038/s41597-026-08751-6",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1038/s41597-026-08751-6",
+              "arxiv:2608.28768",
+              "url:https://doi.org/10.1038/s41597-026-08751-6"
+            ]
+          },
+          {
+            "uid": "5b4cf32af66ce90ab6c34cc7",
+            "title": "Multimodal Audio-Visual Speech Recognition in the Era of Large Language Models: A Comprehensive Review, Challenges, and Future Prospects",
+            "url": "https://doi.org/10.1007/s12559-026-10682-8",
+            "published": "2026-11-27T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Multimodal",
+            "kind": "research",
+            "doi": "10.1007/s12559-026-10682-8",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1007/s12559-026-10682-8",
+              "url:https://doi.org/10.1007/s12559-026-10682-8"
+            ]
+          },
+          {
+            "uid": "7a51fae0b85ca3ca652461e0",
+            "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+            "url": "https://arxiv.org/abs/2611.34944",
+            "published": "2026-11-25T18:59:59+00:00",
+            "summary": "",
+            "source": "arXiv Perception",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2611.34944",
+              "url:https://arxiv.org/abs/2611.34944"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
