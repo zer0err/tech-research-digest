@@ -1,5 +1,104 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-11-29）",
+    "date": "2026-11-29T18:12:03.586459+08:00",
+    "scheduled_at": "2026-11-29T18:00:00+08:00",
+    "rotation": "B",
+    "count": 6,
+    "url": "posts/20261129-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：多模态生成与交互、具身智能与机器人。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing",
+          "url": "https://doi.org/10.1038/s41597-026-08751-6",
+          "publisher": "OpenAlex Multimodal",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-11-27T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1038/s41597-026-08751-6",
+          "kind": "research"
+        },
+        {
+          "title": "Multimodal Audio-Visual Speech Recognition in the Era of Large Language Models: A Comprehensive Review, Challenges, and Future Prospects",
+          "url": "https://doi.org/10.1007/s12559-026-10682-8",
+          "publisher": "OpenAlex Multimodal",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-11-27T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1007/s12559-026-10682-8",
+          "kind": "research"
+        },
+        {
+          "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+          "url": "https://arxiv.org/abs/2611.34944",
+          "publisher": "arXiv Perception",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-11-25T18:59:59+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "Development of Low-Cost Autonomous Mobile Robot Navigation System for Indoor Industrial Logistics",
+          "url": "https://doi.org/10.25139/ijair.v8i2.12800",
+          "publisher": "Crossref Embodied",
+          "host": "doi.org",
+          "family": "书目索引",
+          "published": "2026-11-29T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.25139/ijair.v8i2.12800",
+          "kind": "research"
+        },
+        {
+          "title": "Robotics and Automation for Precision FieldOperations in Crop Production: Architectures,Applications, Evidence and Barriers",
+          "url": "https://doi.org/10.68235/c8q6vg81",
+          "publisher": "Crossref Embodied",
+          "host": "doi.org",
+          "family": "书目索引",
+          "published": "2026-11-28T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.68235/c8q6vg81",
+          "kind": "research"
+        },
+        {
+          "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+          "url": "https://doi.org/10.1038/s42256-026-01320-x",
+          "publisher": "OpenAlex Embodied",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-11-27T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1038/s42256-026-01320-x",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "multimodal",
+        "source_topic": "multimodal",
+        "title": "多模态生成与交互",
+        "anchor": "edition-1"
+      },
+      {
+        "topic": "robotics",
+        "source_topic": "robotics",
+        "title": "具身智能与机器人",
+        "anchor": "edition-2"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-11-28）",
     "date": "2026-11-28T18:12:06.398141+08:00",
     "scheduled_at": "2026-11-28T18:00:00+08:00",

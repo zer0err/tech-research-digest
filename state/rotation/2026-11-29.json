@@ -1,6 +1,6 @@
 {
   "day": "2026-11-29",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "multimodal",
@@ -143,5 +143,117 @@
       "status": "analysis_rejected",
       "attempts": 2
     }
+  },
+  "sealed_at": "2026-11-29T18:12:03.586459+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-11-29）",
+    "url": "https://vorasio.com/posts/20261129-daily.html",
+    "created_at": "2026-11-29T18:12:03.586459+08:00",
+    "scheduled_at": "2026-11-29T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "97fdb6c4914c713b4fc2e019",
+        "title": "A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing",
+        "url": "https://doi.org/10.1038/s41597-026-08751-6",
+        "published": "2026-11-27T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Multimodal",
+        "kind": "research",
+        "doi": "10.1038/s41597-026-08751-6",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1038/s41597-026-08751-6",
+          "arxiv:2608.28768",
+          "url:https://doi.org/10.1038/s41597-026-08751-6"
+        ]
+      },
+      {
+        "uid": "5b4cf32af66ce90ab6c34cc7",
+        "title": "Multimodal Audio-Visual Speech Recognition in the Era of Large Language Models: A Comprehensive Review, Challenges, and Future Prospects",
+        "url": "https://doi.org/10.1007/s12559-026-10682-8",
+        "published": "2026-11-27T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Multimodal",
+        "kind": "research",
+        "doi": "10.1007/s12559-026-10682-8",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1007/s12559-026-10682-8",
+          "url:https://doi.org/10.1007/s12559-026-10682-8"
+        ]
+      },
+      {
+        "uid": "7a51fae0b85ca3ca652461e0",
+        "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+        "url": "https://arxiv.org/abs/2611.34944",
+        "published": "2026-11-25T18:59:59+00:00",
+        "summary": "",
+        "source": "arXiv Perception",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2611.34944",
+          "url:https://arxiv.org/abs/2611.34944"
+        ]
+      },
+      {
+        "uid": "a50d6d4b65ccab86c1da90ee",
+        "title": "Development of Low-Cost Autonomous Mobile Robot Navigation System for Indoor Industrial Logistics",
+        "url": "https://doi.org/10.25139/ijair.v8i2.12800",
+        "published": "2026-11-29T00:00:00+00:00",
+        "summary": "",
+        "source": "Crossref Embodied",
+        "kind": "research",
+        "doi": "10.25139/ijair.v8i2.12800",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.25139/ijair.v8i2.12800",
+          "url:https://doi.org/10.25139/ijair.v8i2.12800"
+        ]
+      },
+      {
+        "uid": "7f38287a1acc94d8b0de2916",
+        "title": "Robotics and Automation for Precision FieldOperations in Crop Production: Architectures,Applications, Evidence and Barriers",
+        "url": "https://doi.org/10.68235/c8q6vg81",
+        "published": "2026-11-28T00:00:00+00:00",
+        "summary": "",
+        "source": "Crossref Embodied",
+        "kind": "research",
+        "doi": "10.68235/c8q6vg81",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.68235/c8q6vg81",
+          "url:https://doi.org/10.68235/c8q6vg81"
+        ]
+      },
+      {
+        "uid": "2d871e2cd8d92dd06ea5671d",
+        "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+        "url": "https://doi.org/10.1038/s42256-026-01320-x",
+        "published": "2026-11-27T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Embodied",
+        "kind": "research",
+        "doi": "10.1038/s42256-026-01320-x",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1038/s42256-026-01320-x",
+          "arxiv:2609.00539",
+          "url:https://doi.org/10.1038/s42256-026-01320-x"
+        ]
+      }
+    ],
+    "published_count": 6,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }
