@@ -72,9 +72,69 @@
     "13": {
       "domain": "robotics",
       "cutoff": "2026-11-29T13:00:00+08:00",
-      "finished_at": "2026-11-29T13:12:11.013117+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-11-29T14:13:01.747066+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "robotics",
+        "title": "具身智能与机器人",
+        "report": "## 本期结论\n1. 低成本自主移动机器人（AMR）在室内工业物流中的导航系统已实现实地实验验证，能够在多种障碍配置下完成路径规划与碰撞避免，显示出与传统AGV相比在硬件成本与部署灵活性上的优势。[1]  \n2. 机器人与自动化在精准田间作业中的应用仍处于实验与原型阶段，缺乏大规模田间试验数据，现有文献多为综述或模型预测，尚未形成可直接推广的实证依据。[2]  \n3. 通过利用非线性机械共振的理论框架，四足机器人eBert在仿真与硬件实验中均能实现多种步态，证明了在设计阶段预测非线性动力学并利用其产生自然步态的可行性。[3]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 |\n|------|----------|------------|----------|----------------|\n| [1] | 开发低成本AMR导航系统，替代传统AGV | 采用Hector SLAM、A*路径规划、PD控制，硬件为NVIDIA Jetson Nano + Arduino驱动 | 多实验室规模场景测试，展示障碍检测、动态停止、窄缝通过等功能 | A（摘要含方法、实验场景与定量结果） |\n| [2] | 综述精准田间作业中的机器人与自动化 | 文献综述，区分规则化与自适应闭环机器人，评估TRL与证据类型 | 仅引用单个研究的百分比（11‑90%）并标注为非机器人特定 | C（主张缺少实验细节，未提供具体数据） |\n| [3] | 证明非线性共振可驱动多步态四足机器人 | 理论工具识别六个非线性模态，黑盒优化步长，仿真与硬件验证 | 实验显示eBert在硬件上实现多种速度对应的步态 | B（含方法及定性结果，部分定量验证） |\n\n## 工程行动建议\n- **验证实验**：在真实工业仓库环境中部署[1]的AMR，记录路径规划成功率、碰撞次数与能耗，比较与传统AGV的性能差异。  \n- **落地评估**：针对[3]的eBert，开展不同地形（平地、斜坡、碎石）下的步态稳定性测试，量化速度与能耗曲线，以评估机械共振在实际工况中的适用性。  \n- **后续跟踪指标**：对[2]中提及的精准田间作业机器人，设定田间试验周期（如季节性作业），跟踪作业效率、农药使用量与作物产量的变化，验证模型预测与实际收益的匹配度。  \n\n## 参考资料\n1. Development of Low-Cost Autonomous Mobile Robot Navigation System for Indoor Industrial Logistics – https://doi.org/10.25139/ijair.v8i2.12800  \n2. Robotics and Automation for Precision FieldOperations in Crop Production: Architectures,Applications, Evidence and Barriers – https://doi.org/10.68235/c8q6vg81  \n3. Exploring nonlinear body oscillations for natural quadruped gaits – https://doi.org/10.1038/s42256-026-01320-x",
+        "items": [
+          {
+            "uid": "a50d6d4b65ccab86c1da90ee",
+            "title": "Development of Low-Cost Autonomous Mobile Robot Navigation System for Indoor Industrial Logistics",
+            "url": "https://doi.org/10.25139/ijair.v8i2.12800",
+            "published": "2026-11-29T00:00:00+00:00",
+            "summary": "",
+            "source": "Crossref Embodied",
+            "kind": "research",
+            "doi": "10.25139/ijair.v8i2.12800",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.25139/ijair.v8i2.12800",
+              "url:https://doi.org/10.25139/ijair.v8i2.12800"
+            ]
+          },
+          {
+            "uid": "7f38287a1acc94d8b0de2916",
+            "title": "Robotics and Automation for Precision FieldOperations in Crop Production: Architectures,Applications, Evidence and Barriers",
+            "url": "https://doi.org/10.68235/c8q6vg81",
+            "published": "2026-11-28T00:00:00+00:00",
+            "summary": "",
+            "source": "Crossref Embodied",
+            "kind": "research",
+            "doi": "10.68235/c8q6vg81",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.68235/c8q6vg81",
+              "url:https://doi.org/10.68235/c8q6vg81"
+            ]
+          },
+          {
+            "uid": "2d871e2cd8d92dd06ea5671d",
+            "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+            "url": "https://doi.org/10.1038/s42256-026-01320-x",
+            "published": "2026-11-27T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Embodied",
+            "kind": "research",
+            "doi": "10.1038/s42256-026-01320-x",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1038/s42256-026-01320-x",
+              "arxiv:2609.00539",
+              "url:https://doi.org/10.1038/s42256-026-01320-x"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 1
+      }
     }
   }
 }
