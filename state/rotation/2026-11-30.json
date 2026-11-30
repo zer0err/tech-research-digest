@@ -19,9 +19,9 @@
     "17": {
       "domain": "models",
       "cutoff": "2026-11-30T17:00:00+08:00",
-      "finished_at": "2026-11-30T17:12:20.933579+08:00",
+      "finished_at": "2026-11-30T17:53:51.182706+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
