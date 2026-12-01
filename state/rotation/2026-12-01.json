@@ -12,9 +12,9 @@
     "13": {
       "domain": "inference",
       "cutoff": "2026-12-01T13:00:00+08:00",
-      "finished_at": "2026-12-01T13:12:17.061798+08:00",
+      "finished_at": "2026-12-01T14:12:17.430970+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
