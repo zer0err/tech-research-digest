@@ -2,44 +2,9 @@
   "version": 1,
   "slots": {
     "2026-12-02:daily_report": {
-      "status": "prepared",
+      "status": "published",
       "updated_at": "2026-12-02T18:12:07.708571+08:00",
-      "attempts": 1,
-      "pending": {
-        "topic": "daily_report",
-        "slot": "daily_report",
-        "title": "VORASIO AI 日报（2026-12-02）",
-        "url": "https://vorasio.com/posts/20261202-daily.html",
-        "created_at": "2026-12-02T18:12:07.708571+08:00",
-        "scheduled_at": "2026-12-02T18:00:00+08:00",
-        "items": [
-          {
-            "uid": "b6f820d23c8bde16b7914244",
-            "title": "Generative AI for visualizing highway construction hazards through synthetic images and temporal sequences",
-            "url": "https://doi.org/10.1108/ci-04-2026-0175",
-            "published": "2026-12-01T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex Model Research",
-            "kind": "research",
-            "doi": "10.1108/ci-04-2026-0175",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.1108/ci-04-2026-0175",
-              "arxiv:2605.11276",
-              "url:https://doi.org/10.1108/ci-04-2026-0175"
-            ]
-          }
-        ],
-        "published_count": 1,
-        "notify": true,
-        "mode": "production",
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "source_topic": "daily_report",
-        "rotation": "B"
-      }
+      "attempts": 1
     },
     "2026-12-01:daily_report": {
       "status": "empty_digest",

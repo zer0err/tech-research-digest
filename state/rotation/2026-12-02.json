@@ -1,43 +1,13 @@
 {
   "day": "2026-12-02",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "knowledge",
       "cutoff": "2026-12-02T09:00:00+08:00",
       "finished_at": "2026-12-02T09:12:16.131327+08:00",
       "status": "prepared",
-      "attempts": 1,
-      "result": {
-        "ok": true,
-        "topic": "knowledge",
-        "title": "知识增强与信息处理",
-        "report": "## 本期结论\n1. 通过生成式 AI 可在单通道模式下以 81.1% 的教育可接受度生成高保真度的高速公路施工危险场景图像，且与专家评估的对齐度达 4.14/5。 [1]  \n2. 生成四阶段时间序列图像的教育可接受度为 61.0%，对齐度略低于单通道模式（3.94/5），但在 CLIP‑based 检索实验中表现出统计显著的检索能力。 [1]  \n3. 该研究表明，基于 OSHA 严重伤害报告文本的生成式 AI 能够在缺乏真实照片的情况下提供可用于安全培训的视觉材料，满足伦理与物流限制。值得关注的信号。 [1]  \n\n\n## 逐项分析\n| 论文 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 开发两种生成式 AI 模式（单通道与时间序列）用于高速公路施工危险可视化 | 采用 CLIP‑based 语义检索评估；单通道模式每个事故生成一张图像，时间序列模式生成四阶段序列；评估指标包括教育可接受度、保真度、对齐度 | 单通道模式 81.1% 可接受度，保真度 4.14/5，对齐度 4.07/5；时间序列模式 61.0% 可接受度，保真度 3.51/5，对齐度 3.94/5；CLIP 检索显示两模式均具显著检索能力 | 仅提供摘要级别结果；缺乏原始数据集规模、模型架构细节、实验设置；未报告低端设备部署或实时性能 | 为安全培训提供可替代真实照片的视觉材料，降低伦理与物流成本；可作为后续在低资源环境下部署的参考框架 |\n\n## 工程行动建议\n- **验证实验**：在本地实验室使用相同 OSHA 伤害报告文本集，复现单通道与时间序列模型，测量教育可接受度、保真度与对齐度；记录模型推理时间与 GPU/CPU 资源占用。  \n- **落地评估**：在施工现场安全培训课程中引入生成图像，收集学员反馈与安全意识提升数据；对比传统实景照片与生成图像的学习效果。  \n- **后续跟踪指标**：监测模型在不同硬件平台（如边缘 GPU、CPU）上的推理延迟与能耗；跟踪生成图像在多语言环境下的可接受度变化；评估模型对新事故类型的泛化能力。  \n\n## 参考资料\n1. Generative AI for visualizing highway construction hazards through synthetic images and temporal sequences. OpenAlex Model Research. https://doi.org/10.1108/ci-04-2026-0175",
-        "items": [
-          {
-            "uid": "b6f820d23c8bde16b7914244",
-            "title": "Generative AI for visualizing highway construction hazards through synthetic images and temporal sequences",
-            "url": "https://doi.org/10.1108/ci-04-2026-0175",
-            "published": "2026-12-01T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex Model Research",
-            "kind": "research",
-            "doi": "10.1108/ci-04-2026-0175",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.1108/ci-04-2026-0175",
-              "arxiv:2605.11276",
-              "url:https://doi.org/10.1108/ci-04-2026-0175"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 1
-      }
+      "attempts": 1
     },
     "13": {
       "domain": "multimodal",
@@ -55,41 +25,7 @@
     }
   },
   "sealed_at": "2026-12-02T18:12:07.708571+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-02）",
-    "url": "https://vorasio.com/posts/20261202-daily.html",
-    "created_at": "2026-12-02T18:12:07.708571+08:00",
-    "scheduled_at": "2026-12-02T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "b6f820d23c8bde16b7914244",
-        "title": "Generative AI for visualizing highway construction hazards through synthetic images and temporal sequences",
-        "url": "https://doi.org/10.1108/ci-04-2026-0175",
-        "published": "2026-12-01T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex Model Research",
-        "kind": "research",
-        "doi": "10.1108/ci-04-2026-0175",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.1108/ci-04-2026-0175",
-          "arxiv:2605.11276",
-          "url:https://doi.org/10.1108/ci-04-2026-0175"
-        ]
-      }
-    ],
-    "published_count": 1,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-02T10:12:18.713013+00:00",
-  "notification_claim": "2026-12-02T10:12:20.521916+00:00"
+  "notification_claim": "2026-12-02T10:12:20.521916+00:00",
+  "finalized_at": "2026-12-02T10:12:24.909797+00:00"
 }
