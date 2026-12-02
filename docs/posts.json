@@ -1,5 +1,43 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-02）",
+    "date": "2026-12-02T18:12:07.708571+08:00",
+    "scheduled_at": "2026-12-02T18:00:00+08:00",
+    "rotation": "B",
+    "count": 1,
+    "url": "posts/20261202-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：知识增强与信息处理。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Generative AI for visualizing highway construction hazards through synthetic images and temporal sequences",
+          "url": "https://doi.org/10.1108/ci-04-2026-0175",
+          "publisher": "OpenAlex Model Research",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-01T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1108/ci-04-2026-0175",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "knowledge",
+        "source_topic": "knowledge",
+        "title": "知识增强与信息处理",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-11-29）",
     "date": "2026-11-29T18:12:03.586459+08:00",
     "scheduled_at": "2026-11-29T18:00:00+08:00",
