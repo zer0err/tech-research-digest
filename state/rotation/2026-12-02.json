@@ -90,5 +90,6 @@
     "source_topic": "daily_report",
     "rotation": "B"
   },
-  "deployed_at": "2026-12-02T10:12:18.713013+00:00"
+  "deployed_at": "2026-12-02T10:12:18.713013+00:00",
+  "notification_claim": "2026-12-02T10:12:20.521916+00:00"
 }
