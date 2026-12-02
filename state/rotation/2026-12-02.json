@@ -45,6 +45,13 @@
       "finished_at": "2026-12-02T13:42:13.636223+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "17": {
+      "domain": "robotics",
+      "cutoff": "2026-12-02T17:00:00+08:00",
+      "finished_at": "2026-12-02T17:12:11.292721+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
