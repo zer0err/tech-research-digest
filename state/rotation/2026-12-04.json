@@ -1,6 +1,6 @@
 {
   "day": "2026-12-04",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "models",
@@ -67,5 +67,55 @@
       "status": "analysis_rejected",
       "attempts": 1
     }
+  },
+  "sealed_at": "2026-12-04T18:12:14.718104+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-04）",
+    "url": "https://vorasio.com/posts/20261204-daily.html",
+    "created_at": "2026-12-04T18:12:14.718104+08:00",
+    "scheduled_at": "2026-12-04T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "bc8339ee60dfcb11bbe85da2",
+        "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+        "url": "https://arxiv.org/abs/2612.04257",
+        "published": "2026-12-02T18:02:05+00:00",
+        "summary": "",
+        "source": "arXiv Model Research",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.04257",
+          "url:https://arxiv.org/abs/2612.04257"
+        ]
+      },
+      {
+        "uid": "d6675543362d049d827f9d99",
+        "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+        "url": "https://arxiv.org/abs/2612.04233",
+        "published": "2026-12-02T17:48:06+00:00",
+        "summary": "",
+        "source": "arXiv Model Research",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.04233",
+          "url:https://arxiv.org/abs/2612.04233"
+        ]
+      }
+    ],
+    "published_count": 2,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }

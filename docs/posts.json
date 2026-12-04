@@ -1,5 +1,54 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-04）",
+    "date": "2026-12-04T18:12:14.718104+08:00",
+    "scheduled_at": "2026-12-04T18:00:00+08:00",
+    "rotation": "B",
+    "count": 2,
+    "url": "posts/20261204-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：基础模型与能力。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+          "url": "https://arxiv.org/abs/2612.04257",
+          "publisher": "arXiv Model Research",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-02T18:02:05+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+          "url": "https://arxiv.org/abs/2612.04233",
+          "publisher": "arXiv Model Research",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-02T17:48:06+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "models",
+        "source_topic": "models",
+        "title": "基础模型与能力",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-02）",
     "date": "2026-12-02T18:12:07.708571+08:00",
     "scheduled_at": "2026-12-02T18:00:00+08:00",
