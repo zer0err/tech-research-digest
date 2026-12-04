@@ -458,6 +458,12 @@
     },
     "daily_report": {
       "ids": [
+        "bc8339ee60dfcb11bbe85da2",
+        "arxiv:2612.04257",
+        "url:https://arxiv.org/abs/2612.04257",
+        "d6675543362d049d827f9d99",
+        "arxiv:2612.04233",
+        "url:https://arxiv.org/abs/2612.04233",
         "b6f820d23c8bde16b7914244",
         "doi:10.1108/ci-04-2026-0175",
         "arxiv:2605.11276",
@@ -513,10 +519,16 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-02T18:12:07.708571+08:00"
+      "updated_at": "2026-12-04T18:12:14.718104+08:00"
     }
   },
   "all_ids": [
+    "bc8339ee60dfcb11bbe85da2",
+    "arxiv:2612.04257",
+    "url:https://arxiv.org/abs/2612.04257",
+    "d6675543362d049d827f9d99",
+    "arxiv:2612.04233",
+    "url:https://arxiv.org/abs/2612.04233",
     "b6f820d23c8bde16b7914244",
     "doi:10.1108/ci-04-2026-0175",
     "arxiv:2605.11276",
@@ -964,6 +976,8 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://arxiv.org/abs/2612.04257",
+    "https://arxiv.org/abs/2612.04233",
     "https://doi.org/10.1108/ci-04-2026-0175",
     "https://doi.org/10.1038/s41597-026-08751-6",
     "https://doi.org/10.1007/s12559-026-10682-8",
@@ -6388,9 +6402,44 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261204-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-04T18:12:14.718104+08:00",
+      "items": [
+        {
+          "uid": "bc8339ee60dfcb11bbe85da2",
+          "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+          "url": "https://arxiv.org/abs/2612.04257",
+          "published": "2026-12-02T18:02:05+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "d6675543362d049d827f9d99",
+          "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+          "url": "https://arxiv.org/abs/2612.04233",
+          "published": "2026-12-02T17:48:06+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-04": {
+      "sent_at": "2026-12-04T10:12:31.709865+00:00",
+      "url": "https://vorasio.com/posts/20261204-daily.html"
+    },
     "2026-12-02": {
       "sent_at": "2026-12-02T10:12:22.510621+00:00",
       "url": "https://vorasio.com/posts/20261202-daily.html"

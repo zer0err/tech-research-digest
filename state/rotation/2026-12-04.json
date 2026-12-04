@@ -1,57 +1,13 @@
 {
   "day": "2026-12-04",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "models",
       "cutoff": "2026-12-04T09:00:00+08:00",
       "finished_at": "2026-12-04T09:45:10.114266+08:00",
       "status": "prepared",
-      "attempts": 2,
-      "result": {
-        "ok": true,
-        "topic": "models",
-        "title": "基础模型与能力",
-        "report": "## 本期结论\n1. **Crashtral 在全车碰撞仿真上实现了显著加速**：该模型在 55k 次仿真数据上训练，能够在秒级完成与传统有限元求解器相当的结果，且在足够容量时单一模型优于针对单车的专用模型[1]。  \n2. **多尺度 Transformer 架构 Armadillo 推动了精度–计算 Pareto 前沿**：相较于以往架构，Armadillo 在地理补丁（geodesic patches）上实现更高效的特征提取，提升了模型在不同车辆形状、材料与厚度变化下的泛化能力[1]。  \n3. **EEG 基础模型的预训练目标决定下游任务的专长与普适性**：MAE 在中间层获得最广泛的表示，AR 在后期层专注于时间预测，SLCL 在早期层快速获取个体信息，但在某些任务上甚至低于未训练网络[2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] Crashtral | 首个全车碰撞仿真基础模型，跨车辆、跨材料泛化 | 55k 次仿真数据（40k 预训练），Armadillo 多尺度 Transformer，地理补丁 | 训练后单模型在等算力下优于 per‑vehicle 专家模型；秒级推理速度 | 仅摘要给出概念与规模，缺乏具体数值与基准对比，证据等级 A（摘要含方法、数据及定量结果） | 可用于加速车辆设计周期，需进一步验证在不同硬件与 mesh 细节上的适配性 |\n| [2] EEG 预训练目标比较 | 系统比较 MAE、AR、SLCL 对 EEG 表示的影响 | 共享 tokenizer 与 backbone，50,894 小时消费 EEG 数据，八个下游任务 | MAE 在中间层表现最佳；AR 与 SLCL 在特定层表现突出；SLCL 在两任务上低于未训练网络 | 仅摘要描述实验设计与结果，缺乏具体指标，证据等级 A | 对 EEG 基础模型的目标选择提供实验依据，提示需关注任务分布与层级信息的保持 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 Crashtral：在本地 GPU 集群上复现 55k 次仿真数据集，测量推理时间与传统 FEM 求解器的误差分布；评估不同车辆模型与 mesh 细节对性能的影响。  \n  - 对 EEG 预训练目标：使用公开 EEG 数据集（如 PhysioNet）复现 MAE、AR、SLCL，记录各层的线性特征贡献与下游任务准确率。  \n- **落地评估**  \n  - Crashtral：与汽车制造商合作，部署在设计阶段的碰撞仿真流程中，跟踪开发周期缩短比例与成本节约。  \n  - EEG：在医疗诊断或人机交互场景中部署，评估模型在实时预测与个体化分析中的鲁棒性。  \n- **后续跟踪指标**  \n  - Crashtral：模型规模、推理延迟、误差率、跨车型泛化度。  \n  - EEG：层级特征贡献度、下游任务准确率、对不同 EEG 采集设备的适配性。\n\n## 参考资料\n1. Crashtral: A Foundation Model for Full-Vehicle Crash Simulation – https://arxiv.org/abs/2612.04257  \n2. An Empirical Comparison of Pretraining Objectives for EEG Foundation Models – https://arxiv.org/abs/2612.04233",
-        "items": [
-          {
-            "uid": "bc8339ee60dfcb11bbe85da2",
-            "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
-            "url": "https://arxiv.org/abs/2612.04257",
-            "published": "2026-12-02T18:02:05+00:00",
-            "summary": "",
-            "source": "arXiv Model Research",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.04257",
-              "url:https://arxiv.org/abs/2612.04257"
-            ]
-          },
-          {
-            "uid": "d6675543362d049d827f9d99",
-            "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
-            "url": "https://arxiv.org/abs/2612.04233",
-            "published": "2026-12-02T17:48:06+00:00",
-            "summary": "",
-            "source": "arXiv Model Research",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.04233",
-              "url:https://arxiv.org/abs/2612.04233"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 2
     },
     "13": {
       "domain": "training",
@@ -69,55 +25,7 @@
     }
   },
   "sealed_at": "2026-12-04T18:12:14.718104+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-04）",
-    "url": "https://vorasio.com/posts/20261204-daily.html",
-    "created_at": "2026-12-04T18:12:14.718104+08:00",
-    "scheduled_at": "2026-12-04T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "bc8339ee60dfcb11bbe85da2",
-        "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
-        "url": "https://arxiv.org/abs/2612.04257",
-        "published": "2026-12-02T18:02:05+00:00",
-        "summary": "",
-        "source": "arXiv Model Research",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.04257",
-          "url:https://arxiv.org/abs/2612.04257"
-        ]
-      },
-      {
-        "uid": "d6675543362d049d827f9d99",
-        "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
-        "url": "https://arxiv.org/abs/2612.04233",
-        "published": "2026-12-02T17:48:06+00:00",
-        "summary": "",
-        "source": "arXiv Model Research",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.04233",
-          "url:https://arxiv.org/abs/2612.04233"
-        ]
-      }
-    ],
-    "published_count": 2,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-04T10:12:27.740843+00:00",
-  "notification_claim": "2026-12-04T10:12:29.761417+00:00"
+  "notification_claim": "2026-12-04T10:12:29.761417+00:00",
+  "finalized_at": "2026-12-04T10:12:32.814079+00:00"
 }
