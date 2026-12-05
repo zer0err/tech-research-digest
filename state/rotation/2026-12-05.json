@@ -19,9 +19,9 @@
     "17": {
       "domain": "multimodal",
       "cutoff": "2026-12-05T17:00:00+08:00",
-      "finished_at": "2026-12-05T17:07:36.293880+08:00",
+      "finished_at": "2026-12-05T17:42:09.204513+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
