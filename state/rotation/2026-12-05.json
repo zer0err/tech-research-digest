@@ -15,6 +15,13 @@
       "finished_at": "2026-12-05T14:13:04.567903+08:00",
       "status": "source_failure",
       "attempts": 2
+    },
+    "17": {
+      "domain": "multimodal",
+      "cutoff": "2026-12-05T17:00:00+08:00",
+      "finished_at": "2026-12-05T17:07:36.293880+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
