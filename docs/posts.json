@@ -1,5 +1,65 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-06）",
+    "date": "2026-12-06T18:12:04.021626+08:00",
+    "scheduled_at": "2026-12-06T18:00:00+08:00",
+    "rotation": "B",
+    "count": 3,
+    "url": "posts/20261206-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：评测、可靠性与安全。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Quantum k-Nearest Neighbor approach to detect energy theft under SDG-7 goals",
+          "url": "https://doi.org/10.1007/s10791-026-10459-5",
+          "publisher": "OpenAlex Device Security",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-04T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1007/s10791-026-10459-5",
+          "kind": "research"
+        },
+        {
+          "title": "Dual-graph adversarial training for robust and zero-day malware detection using graph neural networks",
+          "url": "https://doi.org/10.3389/fdata.2026.1972496",
+          "publisher": "OpenAlex Device Security",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-04T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.3389/fdata.2026.1972496",
+          "kind": "research"
+        },
+        {
+          "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+          "url": "https://arxiv.org/abs/2612.03549",
+          "publisher": "arXiv Hardware Reliability",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-02T10:06:56+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "evaluation",
+        "source_topic": "evaluation",
+        "title": "评测、可靠性与安全",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-04）",
     "date": "2026-12-04T18:12:14.718104+08:00",
     "scheduled_at": "2026-12-04T18:00:00+08:00",

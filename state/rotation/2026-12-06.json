@@ -1,6 +1,6 @@
 {
   "day": "2026-12-06",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "robotics",
@@ -82,5 +82,70 @@
       "status": "no_matching_in_window",
       "attempts": 1
     }
+  },
+  "sealed_at": "2026-12-06T18:12:04.021626+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-06）",
+    "url": "https://vorasio.com/posts/20261206-daily.html",
+    "created_at": "2026-12-06T18:12:04.021626+08:00",
+    "scheduled_at": "2026-12-06T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "4a90a46fd1983ab79656919b",
+        "title": "Quantum k-Nearest Neighbor approach to detect energy theft under SDG-7 goals",
+        "url": "https://doi.org/10.1007/s10791-026-10459-5",
+        "published": "2026-12-04T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Device Security",
+        "kind": "research",
+        "doi": "10.1007/s10791-026-10459-5",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1007/s10791-026-10459-5",
+          "url:https://doi.org/10.1007/s10791-026-10459-5"
+        ]
+      },
+      {
+        "uid": "1bf0e6dc8fbd313e5be4ef27",
+        "title": "Dual-graph adversarial training for robust and zero-day malware detection using graph neural networks",
+        "url": "https://doi.org/10.3389/fdata.2026.1972496",
+        "published": "2026-12-04T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Device Security",
+        "kind": "research",
+        "doi": "10.3389/fdata.2026.1972496",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.3389/fdata.2026.1972496",
+          "url:https://doi.org/10.3389/fdata.2026.1972496"
+        ]
+      },
+      {
+        "uid": "8d851c91ec5ecaae9388009c",
+        "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+        "url": "https://arxiv.org/abs/2612.03549",
+        "published": "2026-12-02T10:06:56+00:00",
+        "summary": "",
+        "source": "arXiv Hardware Reliability",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.03549",
+          "url:https://arxiv.org/abs/2612.03549"
+        ]
+      }
+    ],
+    "published_count": 3,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }
