@@ -8,6 +8,72 @@
       "finished_at": "2026-12-06T10:12:20.665233+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "13": {
+      "domain": "evaluation",
+      "cutoff": "2026-12-06T13:00:00+08:00",
+      "finished_at": "2026-12-06T13:13:07.232740+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "evaluation",
+        "title": "评测、可靠性与安全",
+        "report": "## 本期结论\n1. 量子 k‑最近邻（QkNN）在高不平衡电力消费数据上，利用 SMOTE 处理类别不平衡并采用量子相似度度量，报告了准确率、精确率、召回率、F‑1 分数、Cohen’s κ、ROC 曲线、混淆矩阵、PCA 聚类及盗电检测时间线等多指标，显示出对能耗盗窃检测的鲁棒性与可解释性。[1]  \n2. 双图对抗训练 GNN（DAGR‑GNN）在三大基准数据集（Windows malware、CIC‑PDFMal2022、SOMLAP）上，采用 k‑近邻相似图与梯度‑边缘翻转攻击生成对抗视图，并在共享两层 GCN 上联合训练，取得最高 ROC‑AUC，并在 Windows 数据集上实现最高准确率与 F1 分数；在 CIC‑PDFMal2022 与 SOMLAP 上，虽然基线模型略高于 DAGR‑GNN，但差距不大，表明对抗训练对零日恶意软件检测具有一定提升效果。[2]  \n3. 在时间序列领域适配中，单纯更改测试集标准化统计（使用完整测试集均值/方差）即可使宏 F1 分数提升 4.8–15.0 分点；相反，使用源训练集统计会导致 6.1–14.8 分点的下降；在受限的无标签目标拆分上进行校准可恢复大部分性能。该结果强调了预处理与适配方法的分离与透明度的重要性。[3]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 量子 k‑NN 用于能耗盗窃检测 | 生成高不平衡电力消费数据，SMOTE 处理，量子相似度度量，权重投票 | 多指标评估（准确率、精确率、召回率、F‑1、Cohen’s κ、ROC、混淆矩阵、PCA 聚类、盗电检测时间线） | 仅摘要给出指标，缺乏具体数值与实验细节 → 证据等级 **C** | 若能在真实电网环境验证，可为能源管理系统提供新型检测算法，但需评估量子硬件成本与可扩展性 |\n| [2] | 双图对抗训练 GNN 提升零日恶意软件检测 | k‑近邻相似图、梯度‑边缘翻转攻击、共享两层 GCN、清洁与对抗交叉熵损失、嵌入对齐 | ROC‑AUC、准确率、F1 分数（Windows、CIC‑PDFMal2022、SOMLAP） | 仅摘要给出指标与对比，未提供具体数值或实验设置 → 证据等级 **C** | 对抗训练可增强模型鲁棒性，但需在多样化恶意软件样本与真实网络流量中进一步验证 |\n| [3] | 说明时间序列域适配中预处理对性能的显著影响 | 对 AdaTime benchmark 进行标准化实验，比较完整测试集 vs 源训练集统计，校准与随机偏移增强 | 宏 F1 分数提升 4.8–15.0 点，下降 6.1–14.8 点，校准恢复 | 摘要提供数值范围，但缺乏具体实验细节与数据集描述 → 证据等级 **B** | 强调预处理透明度，对域适配模型的评估与部署具有直接指导意义 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 [1] 的 QkNN，构建与摘要相似的高不平衡电力消费数据集，使用 SMOTE 处理后在量子模拟器或量子硬件上实现相似度度量与投票机制，复现准确率、精确率、召回率等指标。  \n  - 对 [2] 的 DAGR‑GNN，使用公开的 Windows malware、CIC‑PDFMal2022、SOMLAP 数据集，复现 k‑近邻图构建、梯度‑边缘翻转攻击与共享 GCN 训练，评估 ROC‑AUC、准确率与 F1 分数。  \n  - 对 [3] 的预处理实验，使用 AdaTime benchmark，分别采用完整测试集统计、源训练集统计与校准拆分，测量宏 F1 分数变化。  \n- **落地评估**  \n  - 在低端嵌入式设备或边缘节点上部署 QkNN 与 DAGR‑GNN 的轻量化实现，评估推理延迟、能耗与资源占用。  \n  - 对时间序列适配模型，验证在实际传感器数据流中的实时标准化与校准流程，确保不引入额外延迟。  \n- **后续跟踪指标**  \n  - QkNN：盗电检测时间线与误报率随时间的漂移。  \n  - DAGR‑GNN：对抗攻击预算变化对 ROC‑AUC 的影响。  \n  - 时间序列适配：不同标准化策略对多任务性能的长期影响。  \n\n## 参考资料\n1. Quantum k-Nearest Neighbor approach to detect energy theft under SDG-7 goals – https://doi.org/10.1007/s10791-026-10459-5  \n2. Dual-graph adversarial training for robust and zero-day malware detection using graph neural networks – https://doi.org/10.3389/fdata.2026.1972496  \n3. The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation – https://arxiv.org/abs/2612.03549",
+        "items": [
+          {
+            "uid": "4a90a46fd1983ab79656919b",
+            "title": "Quantum k-Nearest Neighbor approach to detect energy theft under SDG-7 goals",
+            "url": "https://doi.org/10.1007/s10791-026-10459-5",
+            "published": "2026-12-04T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Device Security",
+            "kind": "research",
+            "doi": "10.1007/s10791-026-10459-5",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1007/s10791-026-10459-5",
+              "url:https://doi.org/10.1007/s10791-026-10459-5"
+            ]
+          },
+          {
+            "uid": "1bf0e6dc8fbd313e5be4ef27",
+            "title": "Dual-graph adversarial training for robust and zero-day malware detection using graph neural networks",
+            "url": "https://doi.org/10.3389/fdata.2026.1972496",
+            "published": "2026-12-04T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Device Security",
+            "kind": "research",
+            "doi": "10.3389/fdata.2026.1972496",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.3389/fdata.2026.1972496",
+              "url:https://doi.org/10.3389/fdata.2026.1972496"
+            ]
+          },
+          {
+            "uid": "8d851c91ec5ecaae9388009c",
+            "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+            "url": "https://arxiv.org/abs/2612.03549",
+            "published": "2026-12-02T10:06:56+00:00",
+            "summary": "",
+            "source": "arXiv Hardware Reliability",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.03549",
+              "url:https://arxiv.org/abs/2612.03549"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
