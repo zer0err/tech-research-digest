@@ -5,9 +5,9 @@
     "09": {
       "domain": "robotics",
       "cutoff": "2026-12-06T09:00:00+08:00",
-      "finished_at": "2026-12-06T09:12:07.535459+08:00",
+      "finished_at": "2026-12-06T10:12:20.665233+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
