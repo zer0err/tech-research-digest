@@ -458,6 +458,15 @@
     },
     "daily_report": {
       "ids": [
+        "4a90a46fd1983ab79656919b",
+        "doi:10.1007/s10791-026-10459-5",
+        "url:https://doi.org/10.1007/s10791-026-10459-5",
+        "1bf0e6dc8fbd313e5be4ef27",
+        "doi:10.3389/fdata.2026.1972496",
+        "url:https://doi.org/10.3389/fdata.2026.1972496",
+        "8d851c91ec5ecaae9388009c",
+        "arxiv:2612.03549",
+        "url:https://arxiv.org/abs/2612.03549",
         "bc8339ee60dfcb11bbe85da2",
         "arxiv:2612.04257",
         "url:https://arxiv.org/abs/2612.04257",
@@ -519,10 +528,19 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-04T18:12:14.718104+08:00"
+      "updated_at": "2026-12-06T18:12:04.021626+08:00"
     }
   },
   "all_ids": [
+    "4a90a46fd1983ab79656919b",
+    "doi:10.1007/s10791-026-10459-5",
+    "url:https://doi.org/10.1007/s10791-026-10459-5",
+    "1bf0e6dc8fbd313e5be4ef27",
+    "doi:10.3389/fdata.2026.1972496",
+    "url:https://doi.org/10.3389/fdata.2026.1972496",
+    "8d851c91ec5ecaae9388009c",
+    "arxiv:2612.03549",
+    "url:https://arxiv.org/abs/2612.03549",
     "bc8339ee60dfcb11bbe85da2",
     "arxiv:2612.04257",
     "url:https://arxiv.org/abs/2612.04257",
@@ -976,6 +994,9 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.1007/s10791-026-10459-5",
+    "https://doi.org/10.3389/fdata.2026.1972496",
+    "https://arxiv.org/abs/2612.03549",
     "https://arxiv.org/abs/2612.04257",
     "https://arxiv.org/abs/2612.04233",
     "https://doi.org/10.1108/ci-04-2026-0175",
@@ -6433,9 +6454,54 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261206-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-06T18:12:04.021626+08:00",
+      "items": [
+        {
+          "uid": "4a90a46fd1983ab79656919b",
+          "title": "Quantum k-Nearest Neighbor approach to detect energy theft under SDG-7 goals",
+          "url": "https://doi.org/10.1007/s10791-026-10459-5",
+          "published": "2026-12-04T00:00:00+00:00",
+          "source": "OpenAlex Device Security",
+          "doi": "10.1007/s10791-026-10459-5",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "1bf0e6dc8fbd313e5be4ef27",
+          "title": "Dual-graph adversarial training for robust and zero-day malware detection using graph neural networks",
+          "url": "https://doi.org/10.3389/fdata.2026.1972496",
+          "published": "2026-12-04T00:00:00+00:00",
+          "source": "OpenAlex Device Security",
+          "doi": "10.3389/fdata.2026.1972496",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "8d851c91ec5ecaae9388009c",
+          "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+          "url": "https://arxiv.org/abs/2612.03549",
+          "published": "2026-12-02T10:06:56+00:00",
+          "source": "arXiv Hardware Reliability",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-06": {
+      "sent_at": "2026-12-06T10:12:17.628548+00:00",
+      "url": "https://vorasio.com/posts/20261206-daily.html"
+    },
     "2026-12-04": {
       "sent_at": "2026-12-04T10:12:31.709865+00:00",
       "url": "https://vorasio.com/posts/20261204-daily.html"
