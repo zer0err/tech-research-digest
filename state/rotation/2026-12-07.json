@@ -5,9 +5,70 @@
     "09": {
       "domain": "infrastructure",
       "cutoff": "2026-12-07T09:00:00+08:00",
-      "finished_at": "2026-12-07T09:12:11.580017+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-12-07T10:12:18.184808+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "infrastructure",
+        "title": "开发生态与产业基础",
+        "report": "## 本期结论\n1. Neuromorphic 体系在理想并行极限下，时间与占用空间与传统并行计算遵循相同的深度‑尺寸权衡，因而不存在普遍的渐进时间或空间优势，但其能耗可随实际活动量缩放，若计算稀疏或衰减则可获得能耗优势。[1]  \n2. 通过将粒子输运问题转化为条件生成任务，Generative Monte Carlo (GMC) 在光学厚度较大的介质中实现了常数成本的单元传输，显著加速了传统蒙特卡罗方法，且保持了统计精度与收敛速率。[2]  \n3. 采用全脉冲神经网络实现的 MPC 能在网络内部完成受限二次规划的求解，控制轨迹误差随神经元数量的倒数下降，已在质量弹簧阻尼器和三自由度悬停系统上验证闭环跟踪性能。[3]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 构建结构‑追踪框架区分算法结构与执行轨迹，揭示能耗优势来源 | 通过理论分析与实验对比，评估时间、占用与能耗的规模关系 | 证明在理想并行极限下时间与空间无优势，能耗随活动量缩放 | 仅为理论与实验对比，缺乏大规模硬件验证 → **B** | 为评估 neuromorphic 方案能耗潜力提供量化标准，指导稀疏计算场景的硬件设计 |\n| [2] | 将生成式 AI 直接嵌入线性玻尔兹曼方程求解，提出 GMC | 训练条件流匹配网络，使用光学坐标缩放实现跨材料泛化 | 在时间‑依赖非结构化异质基准与三维 Kobayashi 阻挡基准上，保持统计精度与收敛速率，光学厚度大时实现常数成本，速度提升数十倍 | 仅在模拟基准上验证，未在真实硬件上测量推理成本 → **B** | 说明粒子输运可迁移至 AI 推理硬件，降低传统蒙特卡罗在厚介质中的计算瓶颈 |\n| [3] | 完全脉冲 MPC，消除传统处理器的优化负担 | 通过神经工程框架实现原始-对偶流，压缩控制参数至 Legendre 基础 | 在质量弹簧阻尼器与三自由度悬停系统上展示闭环跟踪与误差随神经元数倒数下降 | 仅在仿真与小规模实验验证，未在嵌入式硬件上部署 → **B** | 为低功耗嵌入式控制提供可在 neuromorphic 硬件上实现的完整闭环方案 |\n\n## 工程行动建议\n- **验证实验**  \n  - 在现有 neuromorphic 平台（如 Loihi、BrainChip）上实现 [1] 中的能耗测量，比较稀疏与密集工作负载的实际功耗。  \n  - 在 GPU/TPU 上部署 GMC 模型，记录单元传输成本与传统蒙特卡罗的对比，验证常数成本主张。  \n  - 在嵌入式 neuromorphic 芯片上实现 [3] 的全脉冲 MPC，测量闭环跟踪误差与神经元数量的关系。  \n- **落地评估**  \n  - 评估 neuromorphic 方案在实际稀疏计算任务（如图像分割、语音识别）中的能耗与吞吐量。  \n  - 对 GMC 在工业粒子输运仿真（如核反应堆安全评估）中的可扩展性与成本收益进行案例研究。  \n  - 对全脉冲 MPC 在无人机或机器人控制中的实时性与功耗进行现场测试。  \n- **后续跟踪指标**  \n  - 能耗比例（实际 vs 预期）  \n  - 计算吞吐量（每秒事件/粒子）  \n  - 误差随神经元数的倒数关系斜率  \n  - 软硬件协同优化的实现难度评分  \n\n## 参考资料\n1. A structure-trace framework for identifying neuromorphic computing advantages – https://doi.org/10.1126/sciadv.aej6790  \n2. Generative Monte Carlo sampling for constant-cost particle transport – https://doi.org/10.1073/pnas.2536588123  \n3. Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics – https://arxiv.org/abs/2612.06517",
+        "items": [
+          {
+            "uid": "a92ce31afa94e8d578f13739",
+            "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+            "url": "https://doi.org/10.1126/sciadv.aej6790",
+            "published": "2026-12-04T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1126/sciadv.aej6790",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1126/sciadv.aej6790",
+              "arxiv:2507.17886",
+              "url:https://doi.org/10.1126/sciadv.aej6790"
+            ]
+          },
+          {
+            "uid": "0684d2b61539a8e7eb0e6dbd",
+            "title": "Generative Monte Carlo sampling for constant-cost particle transport",
+            "url": "https://doi.org/10.1073/pnas.2536588123",
+            "published": "2026-12-04T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1073/pnas.2536588123",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1073/pnas.2536588123",
+              "arxiv:2512.13965",
+              "url:https://doi.org/10.1073/pnas.2536588123"
+            ]
+          },
+          {
+            "uid": "80249943f734ce2a667e320b",
+            "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+            "url": "https://arxiv.org/abs/2612.06517",
+            "published": "2026-12-03T20:44:46+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.06517",
+              "url:https://arxiv.org/abs/2612.06517"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
