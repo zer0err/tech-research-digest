@@ -1,6 +1,6 @@
 {
   "day": "2026-12-07",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "infrastructure",
@@ -84,5 +84,72 @@
       "status": "analysis_rejected",
       "attempts": 2
     }
+  },
+  "sealed_at": "2026-12-07T18:12:05.179816+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-07）",
+    "url": "https://vorasio.com/posts/20261207-daily.html",
+    "created_at": "2026-12-07T18:12:05.179816+08:00",
+    "scheduled_at": "2026-12-07T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "a92ce31afa94e8d578f13739",
+        "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+        "url": "https://doi.org/10.1126/sciadv.aej6790",
+        "published": "2026-12-04T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex AI Hardware",
+        "kind": "research",
+        "doi": "10.1126/sciadv.aej6790",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1126/sciadv.aej6790",
+          "arxiv:2507.17886",
+          "url:https://doi.org/10.1126/sciadv.aej6790"
+        ]
+      },
+      {
+        "uid": "0684d2b61539a8e7eb0e6dbd",
+        "title": "Generative Monte Carlo sampling for constant-cost particle transport",
+        "url": "https://doi.org/10.1073/pnas.2536588123",
+        "published": "2026-12-04T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex AI Hardware",
+        "kind": "research",
+        "doi": "10.1073/pnas.2536588123",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.1073/pnas.2536588123",
+          "arxiv:2512.13965",
+          "url:https://doi.org/10.1073/pnas.2536588123"
+        ]
+      },
+      {
+        "uid": "80249943f734ce2a667e320b",
+        "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+        "url": "https://arxiv.org/abs/2612.06517",
+        "published": "2026-12-03T20:44:46+00:00",
+        "summary": "",
+        "source": "arXiv AI Hardware",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.06517",
+          "url:https://arxiv.org/abs/2612.06517"
+        ]
+      }
+    ],
+    "published_count": 3,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }

@@ -1,5 +1,65 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-07）",
+    "date": "2026-12-07T18:12:05.179816+08:00",
+    "scheduled_at": "2026-12-07T18:00:00+08:00",
+    "rotation": "B",
+    "count": 3,
+    "url": "posts/20261207-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：开发生态与产业基础。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+          "url": "https://doi.org/10.1126/sciadv.aej6790",
+          "publisher": "OpenAlex AI Hardware",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-04T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1126/sciadv.aej6790",
+          "kind": "research"
+        },
+        {
+          "title": "Generative Monte Carlo sampling for constant-cost particle transport",
+          "url": "https://doi.org/10.1073/pnas.2536588123",
+          "publisher": "OpenAlex AI Hardware",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-04T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.1073/pnas.2536588123",
+          "kind": "research"
+        },
+        {
+          "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+          "url": "https://arxiv.org/abs/2612.06517",
+          "publisher": "arXiv AI Hardware",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-03T20:44:46+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "infrastructure",
+        "source_topic": "infrastructure",
+        "title": "开发生态与产业基础",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-06）",
     "date": "2026-12-06T18:12:04.021626+08:00",
     "scheduled_at": "2026-12-06T18:00:00+08:00",
