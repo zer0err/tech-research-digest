@@ -458,6 +458,17 @@
     },
     "daily_report": {
       "ids": [
+        "a92ce31afa94e8d578f13739",
+        "doi:10.1126/sciadv.aej6790",
+        "arxiv:2507.17886",
+        "url:https://doi.org/10.1126/sciadv.aej6790",
+        "0684d2b61539a8e7eb0e6dbd",
+        "doi:10.1073/pnas.2536588123",
+        "arxiv:2512.13965",
+        "url:https://doi.org/10.1073/pnas.2536588123",
+        "80249943f734ce2a667e320b",
+        "arxiv:2612.06517",
+        "url:https://arxiv.org/abs/2612.06517",
         "4a90a46fd1983ab79656919b",
         "doi:10.1007/s10791-026-10459-5",
         "url:https://doi.org/10.1007/s10791-026-10459-5",
@@ -528,10 +539,21 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-06T18:12:04.021626+08:00"
+      "updated_at": "2026-12-07T18:12:05.179816+08:00"
     }
   },
   "all_ids": [
+    "a92ce31afa94e8d578f13739",
+    "doi:10.1126/sciadv.aej6790",
+    "arxiv:2507.17886",
+    "url:https://doi.org/10.1126/sciadv.aej6790",
+    "0684d2b61539a8e7eb0e6dbd",
+    "doi:10.1073/pnas.2536588123",
+    "arxiv:2512.13965",
+    "url:https://doi.org/10.1073/pnas.2536588123",
+    "80249943f734ce2a667e320b",
+    "arxiv:2612.06517",
+    "url:https://arxiv.org/abs/2612.06517",
     "4a90a46fd1983ab79656919b",
     "doi:10.1007/s10791-026-10459-5",
     "url:https://doi.org/10.1007/s10791-026-10459-5",
@@ -994,6 +1016,9 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.1126/sciadv.aej6790",
+    "https://doi.org/10.1073/pnas.2536588123",
+    "https://arxiv.org/abs/2612.06517",
     "https://doi.org/10.1007/s10791-026-10459-5",
     "https://doi.org/10.3389/fdata.2026.1972496",
     "https://arxiv.org/abs/2612.03549",
@@ -6495,9 +6520,54 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261207-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-07T18:12:05.179816+08:00",
+      "items": [
+        {
+          "uid": "a92ce31afa94e8d578f13739",
+          "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+          "url": "https://doi.org/10.1126/sciadv.aej6790",
+          "published": "2026-12-04T00:00:00+00:00",
+          "source": "OpenAlex AI Hardware",
+          "doi": "10.1126/sciadv.aej6790",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "0684d2b61539a8e7eb0e6dbd",
+          "title": "Generative Monte Carlo sampling for constant-cost particle transport",
+          "url": "https://doi.org/10.1073/pnas.2536588123",
+          "published": "2026-12-04T00:00:00+00:00",
+          "source": "OpenAlex AI Hardware",
+          "doi": "10.1073/pnas.2536588123",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "80249943f734ce2a667e320b",
+          "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+          "url": "https://arxiv.org/abs/2612.06517",
+          "published": "2026-12-03T20:44:46+00:00",
+          "source": "arXiv AI Hardware",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-07": {
+      "sent_at": "2026-12-07T10:12:20.181641+00:00",
+      "url": "https://vorasio.com/posts/20261207-daily.html"
+    },
     "2026-12-06": {
       "sent_at": "2026-12-06T10:12:17.628548+00:00",
       "url": "https://vorasio.com/posts/20261206-daily.html"
