@@ -76,6 +76,13 @@
       "finished_at": "2026-12-07T14:13:19.433280+08:00",
       "status": "source_failure",
       "attempts": 2
+    },
+    "17": {
+      "domain": "training",
+      "cutoff": "2026-12-07T17:00:00+08:00",
+      "finished_at": "2026-12-07T17:12:25.696709+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
