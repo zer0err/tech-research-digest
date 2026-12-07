@@ -69,6 +69,13 @@
         "reason": "prepared",
         "sources_failed": 0
       }
+    },
+    "13": {
+      "domain": "models",
+      "cutoff": "2026-12-07T13:00:00+08:00",
+      "finished_at": "2026-12-07T13:12:26.212155+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
