@@ -1,6 +1,6 @@
 {
   "day": "2026-12-08",
-  "status": "drafting",
+  "status": "sealed_empty",
   "slots": {
     "09": {
       "domain": "inference",
@@ -23,5 +23,6 @@
       "status": "source_failure",
       "attempts": 1
     }
-  }
+  },
+  "sealed_at": "2026-12-08T18:12:06.092832+08:00"
 }
