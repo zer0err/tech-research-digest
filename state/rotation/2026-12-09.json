@@ -1,6 +1,6 @@
 {
   "day": "2026-12-09",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "multimodal",
@@ -126,5 +126,100 @@
         "sources_failed": 0
       }
     }
+  },
+  "sealed_at": "2026-12-09T18:12:03.281946+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-09）",
+    "url": "https://vorasio.com/posts/20261209-daily.html",
+    "created_at": "2026-12-09T18:12:03.281946+08:00",
+    "scheduled_at": "2026-12-09T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "86117d94114ba381fb294f00",
+        "title": "Perceptions of coding and robotics in a DigiGirlz Workshop for Grades 8 and 9 female learners",
+        "url": "https://doi.org/10.4102/aosis.2026.bk575.05",
+        "published": "2026-12-09T00:00:00+00:00",
+        "summary": "",
+        "source": "Crossref Embodied",
+        "kind": "research",
+        "doi": "10.4102/aosis.2026.bk575.05",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.4102/aosis.2026.bk575.05",
+          "url:https://doi.org/10.4102/aosis.2026.bk575.05"
+        ]
+      },
+      {
+        "uid": "b9d680679d781288e019fa1e",
+        "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+        "url": "https://arxiv.org/abs/2612.13645",
+        "published": "2026-12-08T18:28:55+00:00",
+        "summary": "",
+        "source": "arXiv Embodied Intelligence",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.13645",
+          "url:https://arxiv.org/abs/2612.13645"
+        ]
+      },
+      {
+        "uid": "776d597e2520d9917fcf195b",
+        "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+        "url": "https://arxiv.org/abs/2612.13613",
+        "published": "2026-12-08T18:04:42+00:00",
+        "summary": "",
+        "source": "arXiv Embodied Intelligence",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.13613",
+          "url:https://arxiv.org/abs/2612.13613"
+        ]
+      },
+      {
+        "uid": "470d2ec653c6d651d6724208",
+        "title": "A Multimodal Artificial Intelligence and Data Analytics Framework for Intelligent Supply Chain Decision-Making: An Explainable Deep Learning Approach",
+        "url": "https://doi.org/10.37547/tajet/volume08issue08-02",
+        "published": "2026-12-08T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex Device Security",
+        "kind": "research",
+        "doi": "10.37547/tajet/volume08issue08-02",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.37547/tajet/volume08issue08-02",
+          "url:https://doi.org/10.37547/tajet/volume08issue08-02"
+        ]
+      },
+      {
+        "uid": "d0b9ffd0d3fd8974f1e00c17",
+        "title": "When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis",
+        "url": "https://arxiv.org/abs/2612.06701",
+        "published": "2026-12-04T01:52:30+00:00",
+        "summary": "",
+        "source": "arXiv Hardware Reliability",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.06701",
+          "url:https://arxiv.org/abs/2612.06701"
+        ]
+      }
+    ],
+    "published_count": 5,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }
