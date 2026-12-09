@@ -74,6 +74,57 @@
         "reason": "prepared",
         "sources_failed": 0
       }
+    },
+    "17": {
+      "domain": "evaluation",
+      "cutoff": "2026-12-09T17:00:00+08:00",
+      "finished_at": "2026-12-09T17:12:24.784240+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "evaluation",
+        "title": "评测、可靠性与安全",
+        "report": "## 本期结论\n- **多模态深度网络在供应链决策中的潜力**：MDNN 与传统机器学习模型在同一实验设置下表现出更高的预测准确性，提示多模态特征融合可提升决策支持系统的实时性与可靠性，但缺乏具体数值支持，属于值得关注的信号。[1]  \n- **无标签模型空间诊断的可行性**：提出的无标签理论在四个轴承与电机基准上实现了与最强基线相当的性能，并在成本上更具优势，显示在设备健康监测中可通过仅健康数据实现早期故障警报，属于值得关注的信号。[2]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 提出多模态 AI 与数据分析框架，集成数值、类别、时间及工程特征，用于供应链决策 | 采用 Kaggle 开源供应链数据，进行预处理、特征提取、工程化，训练 Logistic Regression、Decision Tree、Random Forest、SVM、XGBoost、LightGBM、CatBoost 与 MDNN | 仅提及“实验结果表明”但未给出定量指标或对比 | 缺少实验细节与数值，证据等级 C | 若进一步验证，可为实时供应链决策提供更精准的预测模型，但需补充性能数据 |\n| [2] | 开发无标签模型空间诊断理论，提供闭式机制并证明其在无标签条件下的可行性 | 仅健康数据与候选故障位移，计算轨道正交分量与角度分离，四个轴承与电机基准下评估 | 与经典与学习基线相当，成本更低，能提前警报阈值失效 | 论文摘要中已给出实验基准与对比，证据等级 A | 可直接应用于工业设备的在线健康监测，减少标注成本并提升早期警报能力 |\n\n## 工程行动建议\n- **验证实验**：针对 MDNN，构建与论文相同的 Kaggle 数据集，复现预处理与特征工程步骤，记录准确率、召回率等指标；对无标签模型空间方法，在本地设备上采集健康与故障振动数据，验证闭式机制的阈值与警报效果。  \n- **落地评估**：在中小型供应链系统中部署 MDNN，监测决策延迟与业务指标变化；在工业现场部署无标签诊断模型，评估误报率与维护成本。  \n- **后续跟踪指标**：MDNN 的预测准确率、模型更新频率；无标签诊断的误报率、检测延迟、成本节约比例。  \n\n## 参考资料\n1. A Multimodal Artificial Intelligence and Data Analytics Framework for Intelligent Supply Chain Decision-Making: An Explainable Deep Learning Approach – https://doi.org/10.37547/tajet/volume08issue08-02  \n2. When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis – https://arxiv.org/abs/2612.06701",
+        "items": [
+          {
+            "uid": "470d2ec653c6d651d6724208",
+            "title": "A Multimodal Artificial Intelligence and Data Analytics Framework for Intelligent Supply Chain Decision-Making: An Explainable Deep Learning Approach",
+            "url": "https://doi.org/10.37547/tajet/volume08issue08-02",
+            "published": "2026-12-08T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Device Security",
+            "kind": "research",
+            "doi": "10.37547/tajet/volume08issue08-02",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.37547/tajet/volume08issue08-02",
+              "url:https://doi.org/10.37547/tajet/volume08issue08-02"
+            ]
+          },
+          {
+            "uid": "d0b9ffd0d3fd8974f1e00c17",
+            "title": "When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis",
+            "url": "https://arxiv.org/abs/2612.06701",
+            "published": "2026-12-04T01:52:30+00:00",
+            "summary": "",
+            "source": "arXiv Hardware Reliability",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.06701",
+              "url:https://arxiv.org/abs/2612.06701"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
