@@ -1,6 +1,6 @@
 {
   "day": "2026-12-09",
-  "status": "prepared",
+  "status": "deployed",
   "slots": {
     "09": {
       "domain": "multimodal",
@@ -221,5 +221,6 @@
     },
     "source_topic": "daily_report",
     "rotation": "B"
-  }
+  },
+  "deployed_at": "2026-12-09T10:12:13.676487+00:00"
 }
