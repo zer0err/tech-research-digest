@@ -8,6 +8,72 @@
       "finished_at": "2026-12-09T10:12:09.516619+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "13": {
+      "domain": "robotics",
+      "cutoff": "2026-12-09T13:00:00+08:00",
+      "finished_at": "2026-12-09T13:12:20.953760+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "robotics",
+        "title": "具身智能与机器人",
+        "report": "## 本期结论\n1. 在资源受限的嵌入式平台上，VLA-HIL 框架能够同时评估推理延迟、能耗与机器人任务成功率，表明单纯的推理效率评估不足以预测真实部署表现。 [3]  \n2. 通过权重空间的 SAE 方向控制，VLA 模型在 LIBERO‑10 任务中可在 0.5–1.42 秒内缩短执行时间，并在特定控制强度下提升“fast”概念的任务成功率，提示权重空间调节是实现可解释性与安全性的可行途径。 [2]  \n3. DigiGirlz 研讨会显示，女学生在编码与机器人领域的参与度显著低于同龄男生，若不介入，性别差距可能进一步扩大。该研究采用定性方法探讨了学生的世界观，但未提供量化指标。 [1]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [2] | 提出基于 SAE 的权重空间推理时控制方法，提升 VLA 模型可解释性与安全性 | 在 OpenVLA‑Libero10 上对长周期任务进行基准测试，比较提示式与先验权重空间控制 | 在 LIBERO‑10 “fast”概念下，执行时间缩短 0.5–1.42 秒，任务成功率在某些控制强度下提升 | 仅在模拟环境中验证，缺乏真实机器人实验；未报告能耗或碰撞数据；实验规模有限 → 证据等级 A | 为 VLA 模型部署提供可解释的权重调节工具，可用于安全关键场景的实时控制 |\n| [3] | 设计 VLA‑HIL 物理硬件闭环评估框架，联合评估推理延迟、能耗、任务成功率、运动平滑度与碰撞 | 在 NVIDIA Isaac Sim 与 NVIDIA Jetson Orin NX 上实现 SmolVLA 的抓取与推送任务，测试不同 CPU‑GPU 频率配置 | 结果显示硬件配置对任务成功率与能耗有显著影响，强调需同时评估多维度指标 | 仅在仿真与单一硬件平台上测试，未覆盖多种机器人平台或真实环境 → 证据等级 A | 为嵌入式 VLA 部署提供完整评估流程，指导硬件选型与参数调优 |\n| [1] | 调查 Nkangala 区 8–9 年级女学生对编码与机器人的认知差异 | 采用定性分析与建构主义-解释主义范式，访谈与焦点小组 | 发现性别参与度差距显著，若不干预可能扩大 | 未提供量化数据或实验验证，仅为主张性研究 → 证据等级 C | 说明教育干预的重要性，对机器人教育项目的设计与评估提供社会学视角 |\n\n## 工程行动建议\n- **验证实验**：在真实机器人平台上复现 [2] 的 SAE 权重调节，测量执行时间、能耗与碰撞率；在多种嵌入式硬件上运行 [3] 的 VLA‑HIL，记录不同频率配置下的任务成功率与能耗。  \n- **落地评估**：针对教育场景，开展基于 [1] 的量化调查，收集不同性别学生的编码与机器人参与度数据，评估干预措施的效果。  \n- **后续跟踪指标**：  \n  - 对 SAE 控制的可解释性：记录不同概念的成功率变化与执行时间。  \n  - 对 VLA‑HIL 的硬件敏感性：监测 CPU‑GPU 频率、内存占用与任务完成时间。  \n  - 对教育干预：跟踪学生在后续学期的 STEM 课程选修率与竞赛参与度。  \n\n## 参考资料\n1. Perceptions of coding and robotics in a DigiGirlz Workshop for Grades 8 and 9 female learners – https://doi.org/10.4102/aosis.2026.bk575.05  \n2. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models – https://arxiv.org/abs/2612.13645  \n3. VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms – https://arxiv.org/abs/2612.13613",
+        "items": [
+          {
+            "uid": "86117d94114ba381fb294f00",
+            "title": "Perceptions of coding and robotics in a DigiGirlz Workshop for Grades 8 and 9 female learners",
+            "url": "https://doi.org/10.4102/aosis.2026.bk575.05",
+            "published": "2026-12-09T00:00:00+00:00",
+            "summary": "",
+            "source": "Crossref Embodied",
+            "kind": "research",
+            "doi": "10.4102/aosis.2026.bk575.05",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.4102/aosis.2026.bk575.05",
+              "url:https://doi.org/10.4102/aosis.2026.bk575.05"
+            ]
+          },
+          {
+            "uid": "b9d680679d781288e019fa1e",
+            "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+            "url": "https://arxiv.org/abs/2612.13645",
+            "published": "2026-12-08T18:28:55+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.13645",
+              "url:https://arxiv.org/abs/2612.13645"
+            ]
+          },
+          {
+            "uid": "776d597e2520d9917fcf195b",
+            "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+            "url": "https://arxiv.org/abs/2612.13613",
+            "published": "2026-12-08T18:04:42+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.13613",
+              "url:https://arxiv.org/abs/2612.13613"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
