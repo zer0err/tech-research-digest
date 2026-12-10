@@ -8,6 +8,73 @@
       "finished_at": "2026-12-10T09:12:04.549545+08:00",
       "status": "no_matching_in_window",
       "attempts": 1
+    },
+    "13": {
+      "domain": "infrastructure",
+      "cutoff": "2026-12-10T13:00:00+08:00",
+      "finished_at": "2026-12-10T13:12:12.162739+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "infrastructure",
+        "title": "开发生态与产业基础",
+        "report": "## 本期结论\n1. **光学-电子混合神经元可实现 GHz 级时频分析**，25 通道光学耳蜗示例表明 RTD 作为谐振-发火神经元在光信号频率选择上具备高带宽与能效优势[1]。  \n2. **混合信号硬件的子系统感知训练框架可缓解非理想性导致的梯度失配**，通过在前向与反向传播中引入硬件行为模型，提升训练稳定性[2]。  \n3. **MRAM‑STNO 统一架构实现多状态突触与振荡神经元，支持可编程卷积核**，在标准视觉与语音数据集上分别达到 99.76%–87.93% 的准确率，显示出在低功耗 CNN 推理上的潜力[3]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 25 通道光学耳蜗，RTD 谐振-发火神经元 | 通过可调电路阻抗实现频率可调，利用光信号编码为 GHz 级尖峰列 | 仅在实验室中演示 25 通道，未给出功耗或面积数据 | 证据等级 A；摘要含方法、数据与定量结果，但缺乏功耗/面积 | 为高速光学时频分析提供可扩展硬件原型，适合需要低延迟频谱分析的边缘设备 |\n| [2] | 子系统感知训练框架 hxtorch | 模块化行为模型，JIT 生成仅选效应的仿真；硬件感知模式加入饱和等效应 | 仅在 BrainScaleS‑2 上验证，未给出具体精度提升数值 | 证据等级 A；摘要含方法与定量结果，但缺少实验对比 | 可直接用于混合信号 neuromorphic 训练，降低硬件非理想性对模型性能的影响 |\n| [3] | MRAM‑STNO 统一多状态突触+振荡神经元 | 1×8 多状态 MRAM 与 vortex STNO 结合；通过磁场与偏置电流调节多重电阻状态 | 在 MNIST、SVHN、CIFAR‑10、GSC、RadioML 上分别取得 99.76%、87.93%、78.14%、87.96%、56.46% 的准确率 | 证据等级 A；摘要含方法与定量结果，但未给出功耗、面积或延迟 | 为低功耗 CNN 推理提供硬件实现路径，尤其适合可编程卷积核的嵌入式 AI |\n\n## 工程行动建议\n- **验证实验**  \n  - 对[1]的光学耳蜗进行功耗与面积测量，评估在多通道扩展时的可扩展性。  \n  - 在[2]框架下对比使用硬件感知与传统梯度训练在不同硬件非理想性（如噪声、饱和）下的模型精度。  \n  - 对[3]的 MRAM‑STNO 结构进行功耗、延迟与耐久性测试，验证在实际 CNN 推理中的能效比。  \n- **落地评估**  \n  - 将[1]的光学耳蜗集成至边缘音频处理平台，评估实时语音识别的延迟与能耗。  \n  - 在嵌入式系统中部署[2]训练流程，监测训练时间与硬件资源占用。  \n  - 在移动或 IoT 设备上部署[3]的 CNN 核心，比较与传统 GPU/FPGA 的性能与功耗。  \n- **后续跟踪指标**  \n  - 光学耳蜗：通道数、峰值功耗、信噪比。  \n  - 子系统感知训练：梯度对齐误差、训练收敛速度。  \n  - MRAM‑STNO：多状态稳定性、写入延迟、能耗/吞吐比。  \n\n## 参考资料\n[1] Neuromorphic Optical Cochlea with Photonic‑Electronic Spiking Neurons for High‑Speed Signal Frequency Analysis – https://arxiv.org/abs/2612.15185  \n[2] A Composable Framework Enabling Substrate‑Aware Training for Mixed‑Signal Neuromorphic Hardware – https://arxiv.org/abs/2612.14934  \n[3] Reconfigurable multistate MRAM synapses with vortex STNO‑based neurons for scalable in‑memory convolutional neural networks – https://doi.org/10.1038/s44172-026-00821-2",
+        "items": [
+          {
+            "uid": "18607a51b064f606905e09b6",
+            "title": "Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis",
+            "url": "https://arxiv.org/abs/2612.15185",
+            "published": "2026-12-09T15:47:54+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.15185",
+              "url:https://arxiv.org/abs/2612.15185"
+            ]
+          },
+          {
+            "uid": "9ad53d4f9e90ce966f31b745",
+            "title": "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware",
+            "url": "https://arxiv.org/abs/2612.14934",
+            "published": "2026-12-09T13:06:59+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.14934",
+              "url:https://arxiv.org/abs/2612.14934"
+            ]
+          },
+          {
+            "uid": "1483572cc5197798e55f2e70",
+            "title": "Reconfigurable multistate MRAM synapses with vortex STNO-based neurons for scalable in-memory convolutional neural networks",
+            "url": "https://doi.org/10.1038/s44172-026-00821-2",
+            "published": "2026-12-08T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1038/s44172-026-00821-2",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1038/s44172-026-00821-2",
+              "arxiv:2605.29942",
+              "url:https://doi.org/10.1038/s44172-026-00821-2"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
