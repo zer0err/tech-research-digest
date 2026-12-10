@@ -1,6 +1,76 @@
 {
   "version": 1,
   "slots": {
+    "2026-12-10:daily_report": {
+      "status": "prepared",
+      "updated_at": "2026-12-10T18:12:04.249517+08:00",
+      "attempts": 1,
+      "pending": {
+        "topic": "daily_report",
+        "slot": "daily_report",
+        "title": "VORASIO AI 日报（2026-12-10）",
+        "url": "https://vorasio.com/posts/20261210-daily.html",
+        "created_at": "2026-12-10T18:12:04.249517+08:00",
+        "scheduled_at": "2026-12-10T18:00:00+08:00",
+        "items": [
+          {
+            "uid": "18607a51b064f606905e09b6",
+            "title": "Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis",
+            "url": "https://arxiv.org/abs/2612.15185",
+            "published": "2026-12-09T15:47:54+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.15185",
+              "url:https://arxiv.org/abs/2612.15185"
+            ]
+          },
+          {
+            "uid": "9ad53d4f9e90ce966f31b745",
+            "title": "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware",
+            "url": "https://arxiv.org/abs/2612.14934",
+            "published": "2026-12-09T13:06:59+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.14934",
+              "url:https://arxiv.org/abs/2612.14934"
+            ]
+          },
+          {
+            "uid": "1483572cc5197798e55f2e70",
+            "title": "Reconfigurable multistate MRAM synapses with vortex STNO-based neurons for scalable in-memory convolutional neural networks",
+            "url": "https://doi.org/10.1038/s44172-026-00821-2",
+            "published": "2026-12-08T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1038/s44172-026-00821-2",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1038/s44172-026-00821-2",
+              "arxiv:2605.29942",
+              "url:https://doi.org/10.1038/s44172-026-00821-2"
+            ]
+          }
+        ],
+        "published_count": 3,
+        "notify": true,
+        "mode": "production",
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "source_topic": "daily_report",
+        "rotation": "B"
+      }
+    },
     "2026-12-09:daily_report": {
       "status": "published",
       "updated_at": "2026-12-09T18:12:03.281946+08:00",
