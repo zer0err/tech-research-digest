@@ -15,6 +15,13 @@
       "finished_at": "2026-12-11T14:12:16.810520+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "17": {
+      "domain": "agents",
+      "cutoff": "2026-12-11T17:00:00+08:00",
+      "finished_at": "2026-12-11T17:12:07.441031+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
     }
   }
 }
