@@ -8,6 +8,13 @@
       "finished_at": "2026-12-12T10:12:19.661680+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "13": {
+      "domain": "multimodal",
+      "cutoff": "2026-12-12T13:00:00+08:00",
+      "finished_at": "2026-12-12T13:12:16.643391+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
