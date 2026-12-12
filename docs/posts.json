@@ -1,5 +1,54 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-12）",
+    "date": "2026-12-12T18:12:01.239144+08:00",
+    "scheduled_at": "2026-12-12T18:00:00+08:00",
+    "rotation": "B",
+    "count": 2,
+    "url": "posts/20261212-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：具身智能与机器人。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+          "url": "https://arxiv.org/abs/2612.17206",
+          "publisher": "arXiv Embodied Intelligence",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-10T17:59:09+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "url": "https://arxiv.org/abs/2612.17181",
+          "publisher": "arXiv Embodied Intelligence",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-10T17:42:03+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "robotics",
+        "source_topic": "robotics",
+        "title": "具身智能与机器人",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-10）",
     "date": "2026-12-10T18:12:04.249517+08:00",
     "scheduled_at": "2026-12-10T18:00:00+08:00",
