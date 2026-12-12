@@ -19,9 +19,53 @@
     "17": {
       "domain": "robotics",
       "cutoff": "2026-12-12T17:00:00+08:00",
-      "finished_at": "2026-12-12T17:12:06.768704+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-12-12T17:42:12.456400+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "robotics",
+        "title": "具身智能与机器人",
+        "report": "## 本期结论\n1. **WarpGeo‑VLA 在仿真环境中实现了显著的导航成功率提升**：在 UAV‑Flow‑Sim 上取得 83.88% 的整体 SR，较 WorldVLN 提升 5.86 个百分点；在 IndoorUAV‑VLA 上取得 61.13% SR，较 WorldVLN 提升 19.37 个百分点。该结果表明将几何预测与 VLA 结合可在仿真 UAV 任务中显著提升性能。 [1]  \n2. **WarpGeo‑VLA 的几何预测模块能够在大视角变化下生成可用的未来视图**：通过使用当前深度与 VLA 运动提议对 RGB 图像进行 warp，模型能够在未来流中联合预测深度并更新动作令牌，从而实现更精细的动作细化。该机制在实验中被 Ablation 证明为关键组件。 [1]  \n3. **3D Coding 作为一种统一的可执行程序表示，已在多种任务中展示潜力**：论文提出了 50 个数据集与 71 个基准，涵盖从草图到物理仿真等多种形式，且通过代码预训练、监督微调、强化学习等方法实现生成、重建、编辑与库学习。虽然目前缺乏统一评估标准，但其框架为机器人与仿真系统提供了可编辑、可执行的几何与行为模型。 [2]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] WarpGeo‑VLA | 将几何预测与 VLA 结合，提升 UAV 导航性能 | 采用共享几何骨干估计深度，使用 warp 生成未来视图，联合预测深度与动作令牌；在 UAV‑Flow‑Sim 与 IndoorUAV‑VLA 两个仿真数据集上评估 | 83.88% SR / 61.13% SR；相较 WorldVLN 提升 5.86 / 19.37 个百分点 | 仅在仿真环境验证；未提供真实 UAV 试验；实验细节（如训练集规模、超参数）未在摘要中给出；证据等级 A（含方法、数据及定量结果） | 对 UAV 视觉导航系统设计提供可行的几何增强模块，可直接迁移至仿真平台；真实部署需进一步验证 |\n| [2] 3D Coding | 统一 3D 代码表示与评估框架，涵盖多种生成与编辑任务 | 通过代码预训练、监督微调、RL 与符号搜索等方法；列举 50 数据集与 71 基准；提出 counterfactual 评估协议 | 仅在基准上报告指标，未给出具体数值；摘要未列出实验结果 | 缺乏实验细节与真实机器人验证；摘要仅概述框架与潜在应用；证据等级 C（主张缺少实验细节） | 为机器人与仿真系统提供可编辑、可执行的几何与行为模型，未来可用于快速原型与仿真验证 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 WarpGeo‑VLA 在真实 UAV 上进行部署试验，记录成功率、误差分布与对大视角变化的鲁棒性。  \n  - 在 3D Coding 框架下，选取至少一个可执行程序（如基于 procedural geometry 的场景），在仿真机器人平台上执行并评估编辑后是否保持设计意图。  \n- **落地评估**  \n  - 对 WarpGeo‑VLA 的几何预测模块进行模块化评估：在不同深度估计器与 warp 方法下比较 SR。  \n  - 对 3D Coding 的可执行程序进行可编辑性测试：在编辑后执行并比较与原始程序的行为差异。  \n- **后续跟踪指标**  \n  - 真实 UAV 上的 SR、NDTW、误差分布；  \n  - 3D Coding 生成程序的执行时间、编辑后行为一致性指标；  \n  - 代码预训练与微调的收敛速度与泛化能力。  \n\n## 参考资料\n1. Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation. arXiv Embodied Intelligence. https://arxiv.org/abs/2612.17206  \n2. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications. arXiv Embodied Intelligence. https://arxiv.org/abs/2612.17181",
+        "items": [
+          {
+            "uid": "ccd1b34aa123bb2cf41cc59e",
+            "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+            "url": "https://arxiv.org/abs/2612.17206",
+            "published": "2026-12-10T17:59:09+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.17206",
+              "url:https://arxiv.org/abs/2612.17206"
+            ]
+          },
+          {
+            "uid": "473807dd0794f2a619c06845",
+            "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+            "url": "https://arxiv.org/abs/2612.17181",
+            "published": "2026-12-10T17:42:03+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.17181",
+              "url:https://arxiv.org/abs/2612.17181"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
