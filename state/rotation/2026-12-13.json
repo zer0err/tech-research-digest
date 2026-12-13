@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-13",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "evaluation",
+      "cutoff": "2026-12-13T09:00:00+08:00",
+      "finished_at": "2026-12-13T09:12:13.690546+08:00",
+      "status": "deduplicated",
+      "attempts": 1
+    }
+  }
+}
