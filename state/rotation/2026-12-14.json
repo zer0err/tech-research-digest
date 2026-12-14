@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-14",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "models",
+      "cutoff": "2026-12-14T09:00:00+08:00",
+      "finished_at": "2026-12-14T09:12:55.062346+08:00",
+      "status": "source_failure",
+      "attempts": 1
+    }
+  }
+}
