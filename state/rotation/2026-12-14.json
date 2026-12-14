@@ -1,57 +1,13 @@
 {
   "day": "2026-12-14",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "models",
       "cutoff": "2026-12-14T09:00:00+08:00",
       "finished_at": "2026-12-14T10:12:41.419803+08:00",
       "status": "prepared",
-      "attempts": 2,
-      "result": {
-        "ok": true,
-        "topic": "models",
-        "title": "基础模型与能力",
-        "report": "## 本期结论\n1. **AuraID 2.0 通过闭环架构实现多模态科学数据的实时解释与自适应采集**，在 SEM、micro‑CT、TEM/STEM 及 XRD 等多种实验流程中均能动态评估测量质量并决定后续动作 [1]。  \n2. **MinCPSD 通过对比自我蒸馏提升思考型模型在高难度数学题上的通过率**，在 AIME 与 HMMT 任务中单轮自蒸馏可将 Qwen3‑4B 的 pass@4 从 2 提升至 13，进一步迭代可达 17/20 [2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 |\n|------|----------|------------|----------|----------------|\n| [1] Owl‑AuraID 2.0 | 统一闭环多模态智能实验系统 | 结合图像/光谱解析、参数推荐、工作流管理与仪器执行；使用计算机使用代理或程序化接口实现动态采集 | 仅示例工作流（SEM 定位、micro‑CT 对准、TEM/STEM 粒子跟踪、XRD 重新扫描）未给出定量指标 | C（缺少实验细节与定量结果） |\n| [2] MinCPSD | 将黑盒推理模型转化为思考型学生的自我蒸馏框架 | 对比自我蒸馏（OPSD）与传统 SFT；在 AIME、HMMT、LiveCodeBench 上评估 | 单轮自蒸馏后 Qwen3‑4B pass@4 从 2 提升至 13，进一步迭代可达 17/20；在 LiveCodeBench 三/四项中领先 | B（含方法与定性/定量结果，但缺少完整基线与对照） |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 AuraID 2.0，构建小规模闭环实验（如 SEM 定位）并记录每一步的质量评估与采集决策，验证框架的可行性。  \n  - 对 MinCPSD，复现 AIME/HMMT 任务的单轮自蒸馏流程，记录通过率变化，并与原始 Qwen3‑4B 进行对照。  \n- **落地评估**  \n  - 评估 AuraID 2.0 在低端实验设备上的部署可行性：考虑计算资源、网络延迟与接口兼容性。  \n  - 对 MinCPSD，评估在不同规模模型（如 Qwen3‑8B）上的性能提升是否保持一致。  \n- **后续跟踪指标**  \n  - AuraID 2.0：测量闭环响应时间、误检率与实验效率提升。  \n  - MinCPSD：监控多轮蒸馏后的稳定性、模型尺寸变化与推理速度。  \n\n## 参考资料\n1. Owl‑AuraID 2.0: An Intelligent System for Scientific Understanding and Closed‑Loop Instrumentation – https://arxiv.org/abs/2612.17965  \n2. MinCPSD: Distillation of a Black‑Box Model into a Thinking Model with Minimal Contrastive On‑Policy Self‑Distillation – https://arxiv.org/abs/2612.17933",
-        "items": [
-          {
-            "uid": "f3833855fee0dbedb4418c45",
-            "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-            "url": "https://arxiv.org/abs/2612.17965",
-            "published": "2026-12-11T04:27:55+00:00",
-            "summary": "",
-            "source": "arXiv Model Research",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.17965",
-              "url:https://arxiv.org/abs/2612.17965"
-            ]
-          },
-          {
-            "uid": "5be4b4c4b0afa90a3bd5c7d9",
-            "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
-            "url": "https://arxiv.org/abs/2612.17933",
-            "published": "2026-12-11T03:45:24+00:00",
-            "summary": "",
-            "source": "arXiv Model Research",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.17933",
-              "url:https://arxiv.org/abs/2612.17933"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 2
     },
     "13": {
       "domain": "training",
@@ -69,55 +25,7 @@
     }
   },
   "sealed_at": "2026-12-14T18:12:14.921426+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-14）",
-    "url": "https://vorasio.com/posts/20261214-daily.html",
-    "created_at": "2026-12-14T18:12:14.921426+08:00",
-    "scheduled_at": "2026-12-14T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "f3833855fee0dbedb4418c45",
-        "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-        "url": "https://arxiv.org/abs/2612.17965",
-        "published": "2026-12-11T04:27:55+00:00",
-        "summary": "",
-        "source": "arXiv Model Research",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.17965",
-          "url:https://arxiv.org/abs/2612.17965"
-        ]
-      },
-      {
-        "uid": "5be4b4c4b0afa90a3bd5c7d9",
-        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
-        "url": "https://arxiv.org/abs/2612.17933",
-        "published": "2026-12-11T03:45:24+00:00",
-        "summary": "",
-        "source": "arXiv Model Research",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.17933",
-          "url:https://arxiv.org/abs/2612.17933"
-        ]
-      }
-    ],
-    "published_count": 2,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-14T10:12:25.578154+00:00",
-  "notification_claim": "2026-12-14T10:12:27.343117+00:00"
+  "notification_claim": "2026-12-14T10:12:27.343117+00:00",
+  "finalized_at": "2026-12-14T10:12:31.439570+00:00"
 }

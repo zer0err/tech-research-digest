@@ -458,6 +458,12 @@
     },
     "daily_report": {
       "ids": [
+        "f3833855fee0dbedb4418c45",
+        "arxiv:2612.17965",
+        "url:https://arxiv.org/abs/2612.17965",
+        "5be4b4c4b0afa90a3bd5c7d9",
+        "arxiv:2612.17933",
+        "url:https://arxiv.org/abs/2612.17933",
         "ccd1b34aa123bb2cf41cc59e",
         "arxiv:2612.17206",
         "url:https://arxiv.org/abs/2612.17206",
@@ -570,10 +576,16 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-12T18:12:01.239144+08:00"
+      "updated_at": "2026-12-14T18:12:14.921426+08:00"
     }
   },
   "all_ids": [
+    "f3833855fee0dbedb4418c45",
+    "arxiv:2612.17965",
+    "url:https://arxiv.org/abs/2612.17965",
+    "5be4b4c4b0afa90a3bd5c7d9",
+    "arxiv:2612.17933",
+    "url:https://arxiv.org/abs/2612.17933",
     "ccd1b34aa123bb2cf41cc59e",
     "arxiv:2612.17206",
     "url:https://arxiv.org/abs/2612.17206",
@@ -1078,6 +1090,8 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://arxiv.org/abs/2612.17965",
+    "https://arxiv.org/abs/2612.17933",
     "https://arxiv.org/abs/2612.17206",
     "https://arxiv.org/abs/2612.17181",
     "https://arxiv.org/abs/2612.15185",
@@ -6766,9 +6780,44 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261214-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-14T18:12:14.921426+08:00",
+      "items": [
+        {
+          "uid": "f3833855fee0dbedb4418c45",
+          "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+          "url": "https://arxiv.org/abs/2612.17965",
+          "published": "2026-12-11T04:27:55+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "5be4b4c4b0afa90a3bd5c7d9",
+          "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2612.17933",
+          "published": "2026-12-11T03:45:24+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-14": {
+      "sent_at": "2026-12-14T10:12:29.474801+00:00",
+      "url": "https://vorasio.com/posts/20261214-daily.html"
+    },
     "2026-12-12": {
       "sent_at": "2026-12-12T10:12:13.161327+00:00",
       "url": "https://vorasio.com/posts/20261212-daily.html"
