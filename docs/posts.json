@@ -1,5 +1,54 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-14）",
+    "date": "2026-12-14T18:12:14.921426+08:00",
+    "scheduled_at": "2026-12-14T18:00:00+08:00",
+    "rotation": "B",
+    "count": 2,
+    "url": "posts/20261214-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：基础模型与能力。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+          "url": "https://arxiv.org/abs/2612.17965",
+          "publisher": "arXiv Model Research",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-11T04:27:55+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2612.17933",
+          "publisher": "arXiv Model Research",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-11T03:45:24+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "models",
+        "source_topic": "models",
+        "title": "基础模型与能力",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-12）",
     "date": "2026-12-12T18:12:01.239144+08:00",
     "scheduled_at": "2026-12-12T18:00:00+08:00",

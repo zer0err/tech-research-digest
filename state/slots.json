@@ -1,6 +1,60 @@
 {
   "version": 1,
   "slots": {
+    "2026-12-14:daily_report": {
+      "status": "prepared",
+      "updated_at": "2026-12-14T18:12:14.921426+08:00",
+      "attempts": 1,
+      "pending": {
+        "topic": "daily_report",
+        "slot": "daily_report",
+        "title": "VORASIO AI 日报（2026-12-14）",
+        "url": "https://vorasio.com/posts/20261214-daily.html",
+        "created_at": "2026-12-14T18:12:14.921426+08:00",
+        "scheduled_at": "2026-12-14T18:00:00+08:00",
+        "items": [
+          {
+            "uid": "f3833855fee0dbedb4418c45",
+            "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+            "url": "https://arxiv.org/abs/2612.17965",
+            "published": "2026-12-11T04:27:55+00:00",
+            "summary": "",
+            "source": "arXiv Model Research",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.17965",
+              "url:https://arxiv.org/abs/2612.17965"
+            ]
+          },
+          {
+            "uid": "5be4b4c4b0afa90a3bd5c7d9",
+            "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+            "url": "https://arxiv.org/abs/2612.17933",
+            "published": "2026-12-11T03:45:24+00:00",
+            "summary": "",
+            "source": "arXiv Model Research",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.17933",
+              "url:https://arxiv.org/abs/2612.17933"
+            ]
+          }
+        ],
+        "published_count": 2,
+        "notify": true,
+        "mode": "production",
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "source_topic": "daily_report",
+        "rotation": "B"
+      }
+    },
     "2026-12-13:daily_report": {
       "status": "empty_digest",
       "updated_at": "2026-12-13T18:12:03.784367+08:00",
