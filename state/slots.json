@@ -1,6 +1,11 @@
 {
   "version": 1,
   "slots": {
+    "2026-12-15:daily_report": {
+      "status": "empty_digest",
+      "updated_at": "2026-12-15T18:12:06.177327+08:00",
+      "attempts": 1
+    },
     "2026-12-14:daily_report": {
       "status": "published",
       "updated_at": "2026-12-14T18:12:14.921426+08:00",
