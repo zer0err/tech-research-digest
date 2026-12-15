@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-15",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "agents",
+      "cutoff": "2026-12-15T09:00:00+08:00",
+      "finished_at": "2026-12-15T09:12:05.638006+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
+    }
+  }
+}
