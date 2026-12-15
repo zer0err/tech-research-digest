@@ -12,9 +12,9 @@
     "13": {
       "domain": "knowledge",
       "cutoff": "2026-12-15T13:00:00+08:00",
-      "finished_at": "2026-12-15T13:12:23.473483+08:00",
+      "finished_at": "2026-12-15T14:12:22.570263+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
