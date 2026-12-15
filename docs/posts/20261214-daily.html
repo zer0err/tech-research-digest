@@ -11,8 +11,8 @@
 <header class="site-header reading-header"><a class="reading-brand" href="../index.html" aria-label="VORASIO 首页"><span class="reading-brand-mark" aria-hidden="true">V</span><span>VORASIO</span></a><nav class="reading-nav" aria-label="主导航"><a href="../index.html" aria-current="location">日报</a><a href="../domains/index.html">领域</a><a href="../courses/index.html">学习</a><a href="../tools/index.html">工具</a></nav></header>
 <main id="main" tabindex="-1"><div class="article-layout"><aside class="article-meta"><p class="eyebrow">VORASIO AI 日报</p><dl><dt>实际合成时间</dt><dd data-published-at="2026-12-14T18:12:14.921426+08:00">2026-12-14 18:12 · Asia/Taipei（UTC+8）</dd><dt>计划合成时间</dt><dd><time datetime="2026-12-14T18:00:00+08:00">2026-12-14 18:00 · Asia/Taipei（UTC+8）</time></dd><dt>来源</dt><dd>2 条</dd><dt>阅读提示</dt><dd>关键结论请回查原始资料</dd></dl><a class="back-link" href="../index.html">← 返回全部日报</a></aside><article><p class="kicker">DAILY REPORT · VORASIO AI 日报</p><h1>VORASIO AI 日报（2026-12-14）</h1><!-- provenance:start --><p class="ai-analysis" title="openai/gpt-oss-20b">AI 分析：Groq</p><!-- provenance:end --><p class="disclosure">每批只处理一个领域。采集截止为各批计划时刻，晚于截止的资料不纳入该批。本期未收录：训练方法与数据、推理系统与计算效率。</p><div class="article-body"><section id="edition-1"><p class="kicker">领域简报</p><h2>基础模型与能力</h2><h2>本期结论</h2>
 <ol>
-<li><strong>AuraID 2.0 通过闭环架构实现多模态科学数据的实时解释与自适应采集</strong>，在 SEM、micro‑CT、TEM/STEM 及 XRD 等多种实验流程中均能动态评估测量质量并决定后续动作 [1]。</li>
-<li><strong>MinCPSD 通过对比自我蒸馏提升思考型模型在高难度数学题上的通过率</strong>，在 AIME 与 HMMT 任务中单轮自蒸馏可将 Qwen3‑4B 的 pass@4 从 2 提升至 13，进一步迭代可达 17/20 [2]。</li>
+<li><strong>AuraID 2.0 展示多种仪器的闭环工作流程</strong>，包括 SEM、micro‑CT、TEM/STEM 和 XRD。micro‑CT 三次样本居中平均用时 10 分 22 秒、最终偏移量平均 30.7 微米；没有匹配对照，不能据此断言更快或证明跨仪器实时性能 [1]。</li>
+<li><strong>MinCPSD 在筛出的 41 道 AIME/HMMT 难题上提高了模型的解题数</strong>。Qwen3‑4B 的 pass@4 从强制作答基线的 2/41 到首轮的 13/41，第三轮达到 17/41；8B 第二轮达到 20/41。这不是全题集的通过率 [2]。</li>
 </ol>
 <h2>逐项分析</h2>
 <table>
@@ -30,15 +30,15 @@
 <td>[1] Owl‑AuraID 2.0</td>
 <td>统一闭环多模态智能实验系统</td>
 <td>结合图像/光谱解析、参数推荐、工作流管理与仪器执行；使用计算机使用代理或程序化接口实现动态采集</td>
-<td>仅示例工作流（SEM 定位、micro‑CT 对准、TEM/STEM 粒子跟踪、XRD 重新扫描）未给出定量指标</td>
-<td>C（缺少实验细节与定量结果）</td>
+<td>micro‑CT 三次居中均完成，平均 10 分 22 秒、最终偏移 30.7 微米；其余仪器主要是流程实例</td>
+<td>三次描述性测量，无匹配对照或跨仪器速度基准</td>
 </tr>
 <tr>
 <td>[2] MinCPSD</td>
 <td>将黑盒推理模型转化为思考型学生的自我蒸馏框架</td>
 <td>对比自我蒸馏（OPSD）与传统 SFT；在 AIME、HMMT、LiveCodeBench 上评估</td>
-<td>单轮自蒸馏后 Qwen3‑4B pass@4 从 2 提升至 13，进一步迭代可达 17/20；在 LiveCodeBench 三/四项中领先</td>
-<td>B（含方法与定性/定量结果，但缺少完整基线与对照）</td>
+<td>41 道难题上，4B：2/41 → 13/41，峰值 17/41；8B 峰值 20/41。在论文比较的四种 LiveCodeBench 难题设置中三种领先</td>
+<td>含 SFT、OPSD 等对照；单种子实验，4B 第三轮在原本能解的 109 题中仅保住 98 题</td>
 </tr>
 </tbody>
 </table>
