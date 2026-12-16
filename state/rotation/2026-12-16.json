@@ -15,6 +15,13 @@
       "finished_at": "2026-12-16T13:12:12.165918+08:00",
       "status": "no_matching_in_window",
       "attempts": 1
+    },
+    "17": {
+      "domain": "applications",
+      "cutoff": "2026-12-16T17:00:00+08:00",
+      "finished_at": "2026-12-16T17:12:07.115485+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
     }
   }
 }
