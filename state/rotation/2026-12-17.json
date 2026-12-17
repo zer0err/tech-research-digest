@@ -8,6 +8,13 @@
       "finished_at": "2026-12-17T10:12:10.903018+08:00",
       "status": "analysis_api_failure",
       "attempts": 2
+    },
+    "13": {
+      "domain": "models",
+      "cutoff": "2026-12-17T13:00:00+08:00",
+      "finished_at": "2026-12-17T13:13:29.742905+08:00",
+      "status": "source_failure",
+      "attempts": 1
     }
   }
 }
