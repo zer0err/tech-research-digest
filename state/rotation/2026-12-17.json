@@ -1,6 +1,6 @@
 {
   "day": "2026-12-17",
-  "status": "drafting",
+  "status": "sealed_empty",
   "slots": {
     "09": {
       "domain": "infrastructure",
@@ -23,5 +23,6 @@
       "status": "analysis_api_failure",
       "attempts": 1
     }
-  }
+  },
+  "sealed_at": "2026-12-17T18:12:14.487506+08:00"
 }
