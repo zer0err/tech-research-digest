@@ -15,6 +15,13 @@
       "finished_at": "2026-12-17T14:12:13.503061+08:00",
       "status": "analysis_api_failure",
       "attempts": 2
+    },
+    "17": {
+      "domain": "training",
+      "cutoff": "2026-12-17T17:00:00+08:00",
+      "finished_at": "2026-12-17T17:12:18.787489+08:00",
+      "status": "analysis_api_failure",
+      "attempts": 1
     }
   }
 }
