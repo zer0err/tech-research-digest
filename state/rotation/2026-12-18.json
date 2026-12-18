@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-18",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "inference",
+      "cutoff": "2026-12-18T09:00:00+08:00",
+      "finished_at": "2026-12-18T09:12:12.354374+08:00",
+      "status": "analysis_api_failure",
+      "attempts": 1
+    }
+  }
+}
