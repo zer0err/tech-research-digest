@@ -1,5 +1,65 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-19）",
+    "date": "2026-12-19T18:12:10.865949+08:00",
+    "scheduled_at": "2026-12-19T18:00:00+08:00",
+    "rotation": "B",
+    "count": 3,
+    "url": "posts/20261219-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：多模态生成与交互。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "A Method for Extracting Adaptive Wavelet Features for Speech Phoneme Recognition and Emotional Analysis",
+          "url": "https://doi.org/10.18372/1990-5548.90.21739",
+          "publisher": "Crossref Multimodal",
+          "host": "doi.org",
+          "family": "书目索引",
+          "published": "2026-12-18T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.18372/1990-5548.90.21739",
+          "kind": "research"
+        },
+        {
+          "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+          "url": "https://arxiv.org/abs/2612.29448",
+          "publisher": "arXiv Perception",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-17T18:59:58+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+          "url": "https://arxiv.org/abs/2612.29445",
+          "publisher": "arXiv Perception",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-17T18:59:57+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "multimodal",
+        "source_topic": "multimodal",
+        "title": "多模态生成与交互",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-14）",
     "date": "2026-12-14T18:12:14.921426+08:00",
     "scheduled_at": "2026-12-14T18:00:00+08:00",
