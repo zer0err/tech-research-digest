@@ -458,6 +458,15 @@
     },
     "daily_report": {
       "ids": [
+        "8d30717e5f7a321fc1a8d68a",
+        "doi:10.18372/1990-5548.90.21739",
+        "url:https://doi.org/10.18372/1990-5548.90.21739",
+        "c6d4583c039faeb5d7b51059",
+        "arxiv:2612.29448",
+        "url:https://arxiv.org/abs/2612.29448",
+        "35ac0ecdcc0fb4f278929e88",
+        "arxiv:2612.29445",
+        "url:https://arxiv.org/abs/2612.29445",
         "f3833855fee0dbedb4418c45",
         "arxiv:2612.17965",
         "url:https://arxiv.org/abs/2612.17965",
@@ -576,10 +585,19 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-14T18:12:14.921426+08:00"
+      "updated_at": "2026-12-19T18:12:10.865949+08:00"
     }
   },
   "all_ids": [
+    "8d30717e5f7a321fc1a8d68a",
+    "doi:10.18372/1990-5548.90.21739",
+    "url:https://doi.org/10.18372/1990-5548.90.21739",
+    "c6d4583c039faeb5d7b51059",
+    "arxiv:2612.29448",
+    "url:https://arxiv.org/abs/2612.29448",
+    "35ac0ecdcc0fb4f278929e88",
+    "arxiv:2612.29445",
+    "url:https://arxiv.org/abs/2612.29445",
     "f3833855fee0dbedb4418c45",
     "arxiv:2612.17965",
     "url:https://arxiv.org/abs/2612.17965",
@@ -1090,6 +1108,9 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.18372/1990-5548.90.21739",
+    "https://arxiv.org/abs/2612.29448",
+    "https://arxiv.org/abs/2612.29445",
     "https://arxiv.org/abs/2612.17965",
     "https://arxiv.org/abs/2612.17933",
     "https://arxiv.org/abs/2612.17206",
@@ -6811,9 +6832,54 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261219-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-19T18:12:10.865949+08:00",
+      "items": [
+        {
+          "uid": "8d30717e5f7a321fc1a8d68a",
+          "title": "A Method for Extracting Adaptive Wavelet Features for Speech Phoneme Recognition and Emotional Analysis",
+          "url": "https://doi.org/10.18372/1990-5548.90.21739",
+          "published": "2026-12-18T00:00:00+00:00",
+          "source": "Crossref Multimodal",
+          "doi": "10.18372/1990-5548.90.21739",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "c6d4583c039faeb5d7b51059",
+          "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+          "url": "https://arxiv.org/abs/2612.29448",
+          "published": "2026-12-17T18:59:58+00:00",
+          "source": "arXiv Perception",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "35ac0ecdcc0fb4f278929e88",
+          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+          "url": "https://arxiv.org/abs/2612.29445",
+          "published": "2026-12-17T18:59:57+00:00",
+          "source": "arXiv Perception",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-19": {
+      "sent_at": "2026-12-19T10:12:24.239327+00:00",
+      "url": "https://vorasio.com/posts/20261219-daily.html"
+    },
     "2026-12-14": {
       "sent_at": "2026-12-14T10:12:29.474801+00:00",
       "url": "https://vorasio.com/posts/20261214-daily.html"

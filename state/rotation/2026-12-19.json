@@ -1,72 +1,13 @@
 {
   "day": "2026-12-19",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "multimodal",
       "cutoff": "2026-12-19T09:00:00+08:00",
       "finished_at": "2026-12-19T09:12:15.155063+08:00",
       "status": "prepared",
-      "attempts": 1,
-      "result": {
-        "ok": true,
-        "topic": "multimodal",
-        "title": "多模态生成与交互",
-        "report": "## 本期结论\n1. 采用自适应小波特征可使乌克兰语音素识别准确率提升 4.1%–8.3%，并在情感识别任务中表现出显著优势。 [1]  \n2. 通过组级列表排序的奖励对齐（RankGPO）可在保持确定性 ODE 采样器的同时，显著加速视频生成模型的收敛，并减少 GPU 训练时长。 [2]  \n3. 采用正交解耦与对齐目标的 OctoPhys 在多事件物理视频生成中提升了物理可行性，且在 VideoPhy2、OctoPhysBench 与 Physics‑IQ 上均优于基线模型。 [3]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 |\n|------|----------|------------|----------|----------------|\n| [1] | 自适应小波特征用于语音识别与情感分析 | 采用进化遗传算法优化小波基函数，目标为支持向量机分类准确率；对乌克兰语音素进行实验 | 与传统 MFCC 方法对比，识别准确率提升 4.1%–8.3%；情感分类结果亦有提升（摘要未给出具体数值） | 证据等级 A；实验数据仅限乌克兰语音素，未说明对其他语言或低端设备的适用性；未提供完整实验设置 |\n| [2] | RankGPO：无噪声直接对齐视频流模型 | 组级列表排序，使用交叉熵匹配奖励模型与模型预测的排名；保持确定性 ODE 采样器 | 在视频生成基准上，GPU 小时消耗显著低于 SDE‑GRPO，且性能更优（具体数值未给出） | 证据等级 A；缺乏对不同视频分辨率或硬件的适配性说明；未提供完整实验细节 |\n| [3] | OctoPhys：正交解耦多事件物理视频生成 | 正交性目标抑制事件干扰，对齐目标提升物理可行性；在 VideoPhy2、OctoPhysBench、Physics‑IQ 上评估 | 在所有三个基准上均优于基线模型，物理可行性显著提升（具体指标未给出） | 证据等级 A；未说明模型在低端设备上的推理速度或内存占用；未提供完整实验配置 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 [1] 的自适应小波特征，在多语言语音数据集（如 LibriSpeech）上复现实验，记录不同小波基的参数空间与识别准确率。  \n  - 对 [2] 的 RankGPO，使用公开的 Stable Diffusion 视频模型，在同一 GPU 设备上对比 SDE‑GRPO 与 RankGPO 的训练时长与生成质量。  \n  - 对 [3] 的 OctoPhys，复现其正交解耦与对齐目标，在 OctoPhysBench 上评估物理可行性指标，并测量推理时延。  \n- **落地评估**  \n  - 在边缘设备（如 NVIDIA Jetson Xavier）上部署 [1] 的语音识别模型，评估模型压缩后对识别准确率的影响。  \n  - 在移动端或云端部署 [2] 的视频生成模型，测量生成时延与 GPU 资源占用。  \n  - 在工业物理仿真平台上测试 [3] 的视频生成结果，验证其在真实物理约束下的可行性。  \n- **后续跟踪指标**  \n  - 语音识别：准确率、模型大小、推理时延。  \n  - 视频生成：GPU 小时、生成质量（FID/LPIPS）、物理可行性评分。  \n  - 物理视频：事件解耦度量、对齐损失收敛曲线。  \n\n## 参考资料\n1. A Method for Extracting Adaptive Wavelet Features for Speech Phoneme Recognition and Emotional Analysis – https://doi.org/10.18372/1990-5548.90.21739  \n2. RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking – https://arxiv.org/abs/2612.29448  \n3. OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation – https://arxiv.org/abs/2612.29445",
-        "items": [
-          {
-            "uid": "8d30717e5f7a321fc1a8d68a",
-            "title": "A Method for Extracting Adaptive Wavelet Features for Speech Phoneme Recognition and Emotional Analysis",
-            "url": "https://doi.org/10.18372/1990-5548.90.21739",
-            "published": "2026-12-18T00:00:00+00:00",
-            "summary": "",
-            "source": "Crossref Multimodal",
-            "kind": "research",
-            "doi": "10.18372/1990-5548.90.21739",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.18372/1990-5548.90.21739",
-              "url:https://doi.org/10.18372/1990-5548.90.21739"
-            ]
-          },
-          {
-            "uid": "c6d4583c039faeb5d7b51059",
-            "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-            "url": "https://arxiv.org/abs/2612.29448",
-            "published": "2026-12-17T18:59:58+00:00",
-            "summary": "",
-            "source": "arXiv Perception",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.29448",
-              "url:https://arxiv.org/abs/2612.29448"
-            ]
-          },
-          {
-            "uid": "35ac0ecdcc0fb4f278929e88",
-            "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-            "url": "https://arxiv.org/abs/2612.29445",
-            "published": "2026-12-17T18:59:57+00:00",
-            "summary": "",
-            "source": "arXiv Perception",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.29445",
-              "url:https://arxiv.org/abs/2612.29445"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 1
     },
     "13": {
       "domain": "robotics",
@@ -84,70 +25,7 @@
     }
   },
   "sealed_at": "2026-12-19T18:12:10.865949+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-19）",
-    "url": "https://vorasio.com/posts/20261219-daily.html",
-    "created_at": "2026-12-19T18:12:10.865949+08:00",
-    "scheduled_at": "2026-12-19T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "8d30717e5f7a321fc1a8d68a",
-        "title": "A Method for Extracting Adaptive Wavelet Features for Speech Phoneme Recognition and Emotional Analysis",
-        "url": "https://doi.org/10.18372/1990-5548.90.21739",
-        "published": "2026-12-18T00:00:00+00:00",
-        "summary": "",
-        "source": "Crossref Multimodal",
-        "kind": "research",
-        "doi": "10.18372/1990-5548.90.21739",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.18372/1990-5548.90.21739",
-          "url:https://doi.org/10.18372/1990-5548.90.21739"
-        ]
-      },
-      {
-        "uid": "c6d4583c039faeb5d7b51059",
-        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-        "url": "https://arxiv.org/abs/2612.29448",
-        "published": "2026-12-17T18:59:58+00:00",
-        "summary": "",
-        "source": "arXiv Perception",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.29448",
-          "url:https://arxiv.org/abs/2612.29448"
-        ]
-      },
-      {
-        "uid": "35ac0ecdcc0fb4f278929e88",
-        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-        "url": "https://arxiv.org/abs/2612.29445",
-        "published": "2026-12-17T18:59:57+00:00",
-        "summary": "",
-        "source": "arXiv Perception",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.29445",
-          "url:https://arxiv.org/abs/2612.29445"
-        ]
-      }
-    ],
-    "published_count": 3,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-19T10:12:20.644031+00:00",
-  "notification_claim": "2026-12-19T10:12:22.447308+00:00"
+  "notification_claim": "2026-12-19T10:12:22.447308+00:00",
+  "finalized_at": "2026-12-19T10:12:25.160359+00:00"
 }
