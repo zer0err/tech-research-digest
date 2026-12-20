@@ -1,6 +1,6 @@
 {
   "day": "2026-12-20",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "applications",
@@ -14,69 +14,7 @@
       "cutoff": "2026-12-20T13:00:00+08:00",
       "finished_at": "2026-12-20T13:54:29.957083+08:00",
       "status": "prepared",
-      "attempts": 2,
-      "result": {
-        "ok": true,
-        "topic": "infrastructure",
-        "title": "开发生态与产业基础",
-        "report": "## 本期结论\n1. **SpikeVLM 通过稀疏事件驱动的脉冲网络实现多模态推理，能在保持 92.5% 连续模型性能的同时显著降低能耗**[1]。  \n2. **星形胶质细胞启发的状态增强修复（STAR）可在不增加显著面积或功耗的前提下，补偿记忆体交叉阵列中永久性 stuck‑at 故障**[2]。  \n3. **物理信息化机器学习（PINNs）与科学机器学习（SciML）在自旋电子学中已被用于逆向设计磁性材料与设备，展示了 AI 与硬件协同优化的潜力**[3]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] SpikeVLM | 将连续 VLM 表征转化为稀疏脉冲网络，实现跨模态推理 | Spike‑guided knowledge distillation，层级时间脉冲稳定化，视觉与语言嵌入对齐 | 在多种静态与神经形态基准上保持 92.5% 连续模型性能，能耗显著下降 | 仅提供摘要，缺乏具体实验细节与硬件实现信息 → C | 适用于资源受限的实时推理场景，需进一步验证硬件实现与功耗测量 |\n| [2] STAR | 通过 astrocyte‑inspired 机制修复永久 stuck‑at 故障 | 计算神经科学研究 + 额外 EP 训练步骤，针对 SA‑0 与高导通 stuck‑at | 通过仿真展示在交叉阵列中恢复性能，未给出具体硬件功耗或面积增量 | 摘要未提供实验规模、硬件实现细节 → C | 可用于长寿命 memristive 系统的自愈策略，需实验验证 |\n| [3] Physics‑informed ML in spintronics | 综述 PINNs 与 SciML 在自旋电子学中的应用，提出逆向设计路线 | 讨论 NeuralMAG、DeepH‑pack 等工具，示例磁性材料与设备的自动化设计 | 综述性文献，未给出具体实验数据 | 综述性质，缺乏定量实验结果 → C | 为自旋电子学硬件设计提供 AI 支持的理论框架，需进一步实验验证 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 SpikeVLM 在目标硬件（如 FPGA 或 ASIC）上实现脉冲网络，测量实际功耗与延迟，验证 92.5% 性能保持。  \n  - 在 memristive 交叉阵列上实现 STAR 机制，记录修复前后模型准确率、面积与功耗变化。  \n  - 采用 NeuralMAG 或 DeepH‑pack 对自旋电子学设备进行逆向设计实验，评估模型预测与实验测量的一致性。  \n- **落地评估**  \n  - 评估 SpikeVLM 在边缘设备（如移动端摄像头）上的实时推理可行性，关注功耗与响应时间。  \n  - 在工业级 memristive 系统中部署 STAR，监测长期可靠性与自愈频率。  \n  - 对自旋电子学设计流程进行成本与性能对比，确定 AI 驱动设计是否能降低研发周期。  \n- **后续跟踪指标**  \n  - SpikeVLM：能耗比、推理延迟、模型压缩率。  \n  - STAR：故障恢复率、面积/功耗增量、训练时间。  \n  - PINNs/SciML：设计周期缩短比例、实验验证成功率。  \n\n## 参考资料\n1. Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning – https://arxiv.org/abs/2612.28168  \n2. STAR: Astrocyte-inspired state-augmented repair for supervised memristive AI hardware systems – https://doi.org/10.1088/2634-4386/aed03b  \n3. Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems – https://doi.org/10.1088/1361-6633/aed008",
-        "items": [
-          {
-            "uid": "18d4d5262395239b92bfb9a5",
-            "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
-            "url": "https://arxiv.org/abs/2612.28168",
-            "published": "2026-12-17T08:27:58+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.28168",
-              "url:https://arxiv.org/abs/2612.28168"
-            ]
-          },
-          {
-            "uid": "a25ce6df9052125bb1688ccb",
-            "title": "STAR: Astrocyte-inspired state-augmented repair for supervised memristive AI hardware systems",
-            "url": "https://doi.org/10.1088/2634-4386/aed03b",
-            "published": "2026-12-17T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex AI Hardware",
-            "kind": "research",
-            "doi": "10.1088/2634-4386/aed03b",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.1088/2634-4386/aed03b",
-              "arxiv:2607.15415",
-              "url:https://doi.org/10.1088/2634-4386/aed03b"
-            ]
-          },
-          {
-            "uid": "0433a96ccb12d7eb1a3d5f0e",
-            "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
-            "url": "https://doi.org/10.1088/1361-6633/aed008",
-            "published": "2026-12-17T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex AI Hardware",
-            "kind": "research",
-            "doi": "10.1088/1361-6633/aed008",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.21899",
-              "url:https://arxiv.org/abs/2612.21899",
-              "doi:10.1088/1361-6633/aed008",
-              "url:https://doi.org/10.1088/1361-6633/aed008"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 2
     },
     "17": {
       "domain": "models",
@@ -87,73 +25,7 @@
     }
   },
   "sealed_at": "2026-12-20T18:12:19.175674+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-20）",
-    "url": "https://vorasio.com/posts/20261220-daily.html",
-    "created_at": "2026-12-20T18:12:19.175674+08:00",
-    "scheduled_at": "2026-12-20T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "18d4d5262395239b92bfb9a5",
-        "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
-        "url": "https://arxiv.org/abs/2612.28168",
-        "published": "2026-12-17T08:27:58+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.28168",
-          "url:https://arxiv.org/abs/2612.28168"
-        ]
-      },
-      {
-        "uid": "a25ce6df9052125bb1688ccb",
-        "title": "STAR: Astrocyte-inspired state-augmented repair for supervised memristive AI hardware systems",
-        "url": "https://doi.org/10.1088/2634-4386/aed03b",
-        "published": "2026-12-17T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex AI Hardware",
-        "kind": "research",
-        "doi": "10.1088/2634-4386/aed03b",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.1088/2634-4386/aed03b",
-          "arxiv:2607.15415",
-          "url:https://doi.org/10.1088/2634-4386/aed03b"
-        ]
-      },
-      {
-        "uid": "0433a96ccb12d7eb1a3d5f0e",
-        "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
-        "url": "https://doi.org/10.1088/1361-6633/aed008",
-        "published": "2026-12-17T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex AI Hardware",
-        "kind": "research",
-        "doi": "10.1088/1361-6633/aed008",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.21899",
-          "url:https://arxiv.org/abs/2612.21899",
-          "doi:10.1088/1361-6633/aed008",
-          "url:https://doi.org/10.1088/1361-6633/aed008"
-        ]
-      }
-    ],
-    "published_count": 3,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-20T10:12:30.010482+00:00",
-  "notification_claim": "2026-12-20T10:12:31.597212+00:00"
+  "notification_claim": "2026-12-20T10:12:31.597212+00:00",
+  "finalized_at": "2026-12-20T10:12:34.542890+00:00"
 }
