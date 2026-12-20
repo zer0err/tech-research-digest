@@ -1,6 +1,78 @@
 {
   "version": 1,
   "slots": {
+    "2026-12-20:daily_report": {
+      "status": "prepared",
+      "updated_at": "2026-12-20T18:12:19.175674+08:00",
+      "attempts": 1,
+      "pending": {
+        "topic": "daily_report",
+        "slot": "daily_report",
+        "title": "VORASIO AI 日报（2026-12-20）",
+        "url": "https://vorasio.com/posts/20261220-daily.html",
+        "created_at": "2026-12-20T18:12:19.175674+08:00",
+        "scheduled_at": "2026-12-20T18:00:00+08:00",
+        "items": [
+          {
+            "uid": "18d4d5262395239b92bfb9a5",
+            "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+            "url": "https://arxiv.org/abs/2612.28168",
+            "published": "2026-12-17T08:27:58+00:00",
+            "summary": "",
+            "source": "arXiv AI Hardware",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.28168",
+              "url:https://arxiv.org/abs/2612.28168"
+            ]
+          },
+          {
+            "uid": "a25ce6df9052125bb1688ccb",
+            "title": "STAR: Astrocyte-inspired state-augmented repair for supervised memristive AI hardware systems",
+            "url": "https://doi.org/10.1088/2634-4386/aed03b",
+            "published": "2026-12-17T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1088/2634-4386/aed03b",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.1088/2634-4386/aed03b",
+              "arxiv:2607.15415",
+              "url:https://doi.org/10.1088/2634-4386/aed03b"
+            ]
+          },
+          {
+            "uid": "0433a96ccb12d7eb1a3d5f0e",
+            "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+            "url": "https://doi.org/10.1088/1361-6633/aed008",
+            "published": "2026-12-17T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex AI Hardware",
+            "kind": "research",
+            "doi": "10.1088/1361-6633/aed008",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.21899",
+              "url:https://arxiv.org/abs/2612.21899",
+              "doi:10.1088/1361-6633/aed008",
+              "url:https://doi.org/10.1088/1361-6633/aed008"
+            ]
+          }
+        ],
+        "published_count": 3,
+        "notify": true,
+        "mode": "production",
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "source_topic": "daily_report",
+        "rotation": "B"
+      }
+    },
     "2026-12-19:daily_report": {
       "status": "published",
       "updated_at": "2026-12-19T18:12:10.865949+08:00",

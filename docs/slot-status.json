@@ -1,4 +1,9 @@
 {
+  "2026-12-19:daily_report": {
+    "status": "published",
+    "updated_at": "2026-12-19T18:12:10.865949+08:00",
+    "attempts": 1
+  },
   "2026-12-18:daily_report": {
     "status": "empty_digest",
     "updated_at": "2026-12-18T18:12:34.314621+08:00",
