@@ -8,6 +8,13 @@
       "finished_at": "2026-12-20T09:12:09.552423+08:00",
       "status": "no_matching_in_window",
       "attempts": 1
+    },
+    "13": {
+      "domain": "infrastructure",
+      "cutoff": "2026-12-20T13:00:00+08:00",
+      "finished_at": "2026-12-20T13:12:28.512013+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
