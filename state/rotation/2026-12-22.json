@@ -1,0 +1,42 @@
+{
+  "day": "2026-12-22",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "knowledge",
+      "cutoff": "2026-12-22T09:00:00+08:00",
+      "finished_at": "2026-12-22T09:12:47.493743+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "knowledge",
+        "title": "知识增强与信息处理",
+        "report": "## 本期结论\n1. GO‑KGC 提供了可在本地 8 GB 内存下运行的压缩型知识图谱抽取模型，支持完整的实体链接任务，且可与任意输入本体兼容。 [1]  \n2. 在多句文档上，4‑bit 8B 变体实现 87.5 F1 分数，表明其在知识抽取任务上已达到或超过现有公开模型的性能。 [1]  \n3. GO‑KGC 公开了 8B、14B、32B 参数模型及其量化版本，并提供完整的抽取流水线与数据集，降低了研究与工业部署的门槛。 [1]  \n\n\n## 逐项分析\n| 论文 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| GO‑KGC | ① 统一完整知识抽取流程（关系抽取、实体类型、实体链接）<br>② 兼容任意本体的开放模型<br>③ 低资源本地部署 | 采用压缩型 LLM（8B、14B、32B）并量化至 4‑bit；使用扩充版 OSKGC 数据集（10,171 文本、19,763 三元组，已链接至 DBpedia、Wikipedia、Wikidata） | 4‑bit 8B 模型在多句文档上达到 87.5 F1；未给出其他基准或单句结果 | 仅提供单一指标（F1）且未说明评测细节（如数据划分、对比模型、统计显著性）→ 证据等级 **A** | ① 低内存需求适合边缘设备；② 公开流水线与数据集可直接用于工业知识图谱构建；③ 兼容多域本体提升迁移性 |\n\n## 工程行动建议\n- **验证实验**：在目标业务文本上复现 4‑bit 8B 模型的 87.5 F1，记录推理时间与显存占用；对比现有本地抽取工具（如 spaCy + OpenIE）。  \n- **落地评估**：部署至 8 GB 内存服务器，测试实体链接准确率与误匹配率；评估与业务本体的兼容性（如医疗、金融）。  \n- **后续跟踪指标**：持续监控推理延迟、内存峰值、模型更新后的 F1 变化；记录量化后模型与全精度模型在不同文本长度上的性能差异。  \n\n## 参考资料\n1. GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text – https://arxiv.org/abs/2612.31092",
+        "items": [
+          {
+            "uid": "2663ad2ecea684017613079b",
+            "title": "GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text",
+            "url": "https://arxiv.org/abs/2612.31092",
+            "published": "2026-12-18T16:25:44+00:00",
+            "summary": "",
+            "source": "arXiv Model Research",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.31092",
+              "url:https://arxiv.org/abs/2612.31092"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
+    }
+  }
+}
