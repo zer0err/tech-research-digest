@@ -458,6 +458,9 @@
     },
     "daily_report": {
       "ids": [
+        "2663ad2ecea684017613079b",
+        "arxiv:2612.31092",
+        "url:https://arxiv.org/abs/2612.31092",
         "18d4d5262395239b92bfb9a5",
         "arxiv:2612.28168",
         "url:https://arxiv.org/abs/2612.28168",
@@ -597,10 +600,13 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-20T18:12:19.175674+08:00"
+      "updated_at": "2026-12-22T18:12:15.184203+08:00"
     }
   },
   "all_ids": [
+    "2663ad2ecea684017613079b",
+    "arxiv:2612.31092",
+    "url:https://arxiv.org/abs/2612.31092",
     "18d4d5262395239b92bfb9a5",
     "arxiv:2612.28168",
     "url:https://arxiv.org/abs/2612.28168",
@@ -1132,6 +1138,7 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://arxiv.org/abs/2612.31092",
     "https://arxiv.org/abs/2612.28168",
     "https://doi.org/10.1088/2634-4386/aed03b",
     "https://doi.org/10.1088/1361-6633/aed008",
@@ -6941,9 +6948,34 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261222-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-22T18:12:15.184203+08:00",
+      "items": [
+        {
+          "uid": "2663ad2ecea684017613079b",
+          "title": "GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text",
+          "url": "https://arxiv.org/abs/2612.31092",
+          "published": "2026-12-18T16:25:44+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-22": {
+      "sent_at": "2026-12-22T10:42:25.365785+00:00",
+      "url": "https://vorasio.com/posts/20261222-daily.html"
+    },
     "2026-12-20": {
       "sent_at": "2026-12-20T10:12:33.425672+00:00",
       "url": "https://vorasio.com/posts/20261220-daily.html"
