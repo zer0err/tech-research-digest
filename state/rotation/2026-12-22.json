@@ -37,6 +37,13 @@
         "reason": "prepared",
         "sources_failed": 0
       }
+    },
+    "13": {
+      "domain": "multimodal",
+      "cutoff": "2026-12-22T13:00:00+08:00",
+      "finished_at": "2026-12-22T13:12:29.179749+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
