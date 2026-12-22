@@ -1,6 +1,6 @@
 {
   "day": "2026-12-22",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "knowledge",
@@ -52,5 +52,40 @@
       "status": "analysis_rejected",
       "attempts": 1
     }
+  },
+  "sealed_at": "2026-12-22T18:12:15.184203+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-22）",
+    "url": "https://vorasio.com/posts/20261222-daily.html",
+    "created_at": "2026-12-22T18:12:15.184203+08:00",
+    "scheduled_at": "2026-12-22T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "2663ad2ecea684017613079b",
+        "title": "GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text",
+        "url": "https://arxiv.org/abs/2612.31092",
+        "published": "2026-12-18T16:25:44+00:00",
+        "summary": "",
+        "source": "arXiv Model Research",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.31092",
+          "url:https://arxiv.org/abs/2612.31092"
+        ]
+      }
+    ],
+    "published_count": 1,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }
