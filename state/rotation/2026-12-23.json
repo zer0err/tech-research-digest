@@ -1,6 +1,6 @@
 {
   "day": "2026-12-23",
-  "status": "drafting",
+  "status": "sealed_empty",
   "slots": {
     "09": {
       "domain": "evaluation",
@@ -23,5 +23,6 @@
       "status": "analysis_rejected",
       "attempts": 2
     }
-  }
+  },
+  "sealed_at": "2026-12-23T18:12:09.929175+08:00"
 }
