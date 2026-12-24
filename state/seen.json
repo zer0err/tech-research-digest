@@ -458,6 +458,12 @@
     },
     "daily_report": {
       "ids": [
+        "46f372404b12331d61336557",
+        "arxiv:2612.38200",
+        "url:https://arxiv.org/abs/2612.38200",
+        "80d70de32aba50ad73c02629",
+        "arxiv:2612.38122",
+        "url:https://arxiv.org/abs/2612.38122",
         "2663ad2ecea684017613079b",
         "arxiv:2612.31092",
         "url:https://arxiv.org/abs/2612.31092",
@@ -600,10 +606,16 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-22T18:12:15.184203+08:00"
+      "updated_at": "2026-12-24T18:12:08.231041+08:00"
     }
   },
   "all_ids": [
+    "46f372404b12331d61336557",
+    "arxiv:2612.38200",
+    "url:https://arxiv.org/abs/2612.38200",
+    "80d70de32aba50ad73c02629",
+    "arxiv:2612.38122",
+    "url:https://arxiv.org/abs/2612.38122",
     "2663ad2ecea684017613079b",
     "arxiv:2612.31092",
     "url:https://arxiv.org/abs/2612.31092",
@@ -1138,6 +1150,8 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://arxiv.org/abs/2612.38200",
+    "https://arxiv.org/abs/2612.38122",
     "https://arxiv.org/abs/2612.31092",
     "https://arxiv.org/abs/2612.28168",
     "https://doi.org/10.1088/2634-4386/aed03b",
@@ -6969,9 +6983,44 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261224-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-24T18:12:08.231041+08:00",
+      "items": [
+        {
+          "uid": "46f372404b12331d61336557",
+          "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+          "url": "https://arxiv.org/abs/2612.38200",
+          "published": "2026-12-23T02:45:48+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "80d70de32aba50ad73c02629",
+          "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+          "url": "https://arxiv.org/abs/2612.38122",
+          "published": "2026-12-23T01:12:58+00:00",
+          "source": "arXiv Model Research",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-24": {
+      "sent_at": "2026-12-24T10:12:23.561702+00:00",
+      "url": "https://vorasio.com/posts/20261224-daily.html"
+    },
     "2026-12-22": {
       "sent_at": "2026-12-22T10:42:25.365785+00:00",
       "url": "https://vorasio.com/posts/20261222-daily.html"
