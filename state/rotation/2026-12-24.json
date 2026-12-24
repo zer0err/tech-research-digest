@@ -5,9 +5,53 @@
     "09": {
       "domain": "models",
       "cutoff": "2026-12-24T09:00:00+08:00",
-      "finished_at": "2026-12-24T09:12:35.367724+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-12-24T10:12:30.960911+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "models",
+        "title": "基础模型与能力",
+        "report": "## 本期结论\n1. 通过显式的因果状态估计方法，可在不额外训练的情况下，显著降低四个公开基准系统的均方误差（MSE）和连续排名概率分数（CRPS），并优于规模大得多的时间序列基础模型（TSFMs）[1]。  \n2. 采用基于叶子影响加权的数据混合（VALID）技术，在机器人操作和自动驾驶的三项微调任务中，验证性能提升可达 46%，并在跨任务中保持良好泛化能力[2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 将因果状态估计作为中间任务，解决不规则多变量时间序列的缺失与异步采样问题 | 预训练于合成控制与自治动力学系统，使用值嵌入、通道最近读数摘要与注意力交换 | 在四个公开基准系统上，MSE 与 CRPS 均低于 TSFMs，且 TSFMs 规模大得多 | 证据等级 A：摘要中给出方法、数据来源与定量结果 | 可直接迁移至工业传感网络，减少对同步采样的依赖，提升在线预测精度 |\n| [2] | 通过叶子级别的影响加权数据混合提升物理 AI 基础模型的验证性能 | 采用层级贝叶斯模型估计场景影响，验证锚定先验，KL 正则化镜像下降 | 在机器人操作与自动驾驶的三项微调任务中，验证性能提升至 46% | 证据等级 A：摘要中包含方法、实验任务与定量提升 | 适用于场景稀缺的部署环境，可在有限测量预算下优化微调策略 |\n\n## 工程行动建议\n- **验证实验**：  \n  - 对[1]的因果状态估计器，在目标工业传感网络中部署，记录 MSE 与 CRPS 与现有 TSFMs 的对比。  \n  - 对[2]的 VALID 方法，在本地机器人或自动驾驶仿真环境中，构建叶子级别的场景标签，评估验证性能提升。  \n- **落地评估**：  \n  - 评估低端设备（如边缘 IoT 芯片）上模型推理延迟与能耗，确定是否满足实时需求。  \n  - 对 VALID 的混合策略，测量在不同场景分布下的泛化误差，验证层级贝叶斯估计的有效性。  \n- **后续跟踪指标**：  \n  - 监控因果状态估计器在生产环境中的 MSE/CRPS 漂移；  \n  - 记录 VALID 混合策略对验证集与测试集性能的长期变化；  \n  - 对比不同设备平台的推理吞吐量与功耗，以指导模型压缩或量化。  \n\n## 参考资料\n1. Causal Zero-Shot State Estimation for Irregular Multivariate Time Series – https://arxiv.org/abs/2612.38200  \n2. VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning – https://arxiv.org/abs/2612.38122",
+        "items": [
+          {
+            "uid": "46f372404b12331d61336557",
+            "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+            "url": "https://arxiv.org/abs/2612.38200",
+            "published": "2026-12-23T02:45:48+00:00",
+            "summary": "",
+            "source": "arXiv Model Research",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.38200",
+              "url:https://arxiv.org/abs/2612.38200"
+            ]
+          },
+          {
+            "uid": "80d70de32aba50ad73c02629",
+            "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+            "url": "https://arxiv.org/abs/2612.38122",
+            "published": "2026-12-23T01:12:58+00:00",
+            "summary": "",
+            "source": "arXiv Model Research",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.38122",
+              "url:https://arxiv.org/abs/2612.38122"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
