@@ -56,9 +56,9 @@
     "13": {
       "domain": "training",
       "cutoff": "2026-12-24T13:00:00+08:00",
-      "finished_at": "2026-12-24T13:12:47.373197+08:00",
-      "status": "source_failure",
-      "attempts": 1
+      "finished_at": "2026-12-24T14:12:20.527080+08:00",
+      "status": "analysis_rejected",
+      "attempts": 2
     }
   }
 }
