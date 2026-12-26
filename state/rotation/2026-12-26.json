@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-26",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "robotics",
+      "cutoff": "2026-12-26T09:00:00+08:00",
+      "finished_at": "2026-12-26T09:12:16.355940+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
+    }
+  }
+}
