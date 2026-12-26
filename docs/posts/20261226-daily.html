@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VORASIO AI 日报（2026-12-26）</title><meta name="description" content="VORASIO AI 日报（2026-12-26）：3 条来源，合成于 2026-12-26 18:12（Asia/Taipei）。">
+<link rel="alternate" type="application/rss+xml" title="VORASIO" href="../feed.xml"><link rel="canonical" href="https://vorasio.com/posts/20261226-daily.html"><meta property="article:published_time" content="2026-12-26T18:12:11.710715+08:00"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "VORASIO AI 日报（2026-12-26）", "datePublished": "2026-12-26T18:12:11.710715+08:00", "dateModified": "2026-12-26T18:12:11.710715+08:00", "inLanguage": "zh-CN", "mainEntityOfPage": "https://vorasio.com/posts/20261226-daily.html", "publisher": {"@type": "Organization", "name": "VORASIO"}}</script>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/growth.css">
+<link rel="stylesheet" href="../assets/editorial.css?v=presentation-1">
+<link rel="stylesheet" href="../assets/site-chrome.css?v=reading-1">
+<script type="module" src="../assets/article.js?v=reading-1"></script></head>
+<body><a class="reading-skip" href="#main">跳到正文</a>
+<header class="site-header reading-header"><a class="reading-brand" href="../index.html" aria-label="VORASIO 首页"><span class="reading-brand-mark" aria-hidden="true">V</span><span>VORASIO</span></a><nav class="reading-nav" aria-label="主导航"><a href="../index.html" aria-current="location">日报</a><a href="../domains/index.html">领域</a><a href="../courses/index.html">学习</a><a href="../tools/index.html">工具</a></nav></header>
+<main id="main" tabindex="-1"><div class="article-layout"><aside class="article-meta"><p class="eyebrow">VORASIO AI 日报</p><dl><dt>实际合成时间</dt><dd data-published-at="2026-12-26T18:12:11.710715+08:00">2026-12-26 18:12 · Asia/Taipei（UTC+8）</dd><dt>计划合成时间</dt><dd><time datetime="2026-12-26T18:00:00+08:00">2026-12-26 18:00 · Asia/Taipei（UTC+8）</time></dd><dt>来源</dt><dd>3 条</dd><dt>阅读提示</dt><dd>关键结论请回查原始资料</dd></dl><a class="back-link" href="../index.html">← 返回全部日报</a></aside><article><p class="kicker">DAILY REPORT · VORASIO AI 日报</p><h1>VORASIO AI 日报（2026-12-26）</h1><!-- provenance:start --><p class="ai-analysis" title="openai/gpt-oss-20b">AI 分析：Groq</p><!-- provenance:end --><p class="disclosure">每批只处理一个领域。采集截止为各批计划时刻，晚于截止的资料不纳入该批。本期未收录：评测、可靠性与安全、产品、应用与商业化。</p><div class="article-body"><section id="edition-1"><p class="kicker">领域简报</p><h2>具身智能与机器人</h2><h2>本期结论</h2>
+<ol>
+<li>在受控实验中，基于世界动作模型（W-WAM）的机器人控制在 114 项任务中赢得 62 项，且在三大基准（LIBERO、RoboTwin、RoboCasa）上整体成功率均高于视觉‑语言‑动作模型（Q-VLA）[2]。</li>
+<li>通过联合预测 RGB、像素运动和相对深度的 Motion World Models（MWMs）在多项机器人学习基准上实现了比仅使用 RGB 的世界模型更高的任务成功率[3]。</li>
+<li>采用 Fermatean neutrosophic 超软集‑TOPSIS 的多准则决策方法为机器人系统提供了更灵活的模糊不确定性建模框架，但该工作仅在理论层面给出方法与公式，未提供实验验证[1]。</li>
+</ol>
+<h2>逐项分析</h2>
+<table>
+<thead>
+<tr>
+<th>论文</th>
+<th>核心贡献</th>
+<th>方法与数据</th>
+<th>性能证据</th>
+<th>局限与证据等级</th>
+<th>工程意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>[1]</td>
+<td>提出 Fermatean neutrosophic 超软集（FNS）与 TOPSIS 结合的多准则决策框架</td>
+<td>通过定义 μ³+ν³+η³≤2 的约束，扩展传统模糊与直觉模糊集合</td>
+<td>未给出实验数据，仅在摘要中说明“在多领域已显示显著前景”</td>
+<td>C（缺少实验细节）</td>
+<td>可用于机器人任务优先级排序，但需自行验证其对实际不确定性建模的有效性</td>
+</tr>
+<tr>
+<td>[2]</td>
+<td>对比 WAM 与 VLA 在相同预训练骨干与动作专家下的表现</td>
+<td>采用 Qwen3‑VL‑8B 与 Wan2.2‑TI2V‑5B 预训练骨干，独立训练 638 M 参数流匹配动作专家；在 LIBERO、RoboTwin、RoboCasa 及四项真实任务上评测</td>
+<td>W‑WAM 在 114 项任务中赢 62 项，LIBERO‑Plus 29/40，LIBERO‑Pro 32/40；在四项真实任务中完成率 78% 对 72%（无干扰）[2]</td>
+<td>A（摘要含方法、数据及定量结果）</td>
+<td>证明在相同条件下，WAM 通过仅预测未来帧可提升控制性能，适合需要快速推理的机器人部署</td>
+</tr>
+<tr>
+<td>[3]</td>
+<td>引入 Motion Dreamer 预测 RGB、像素运动与深度，并用 Transformer 动作专家映射到机器人动作</td>
+<td>采用预训练图像‑文本‑视频扩散模型，视图切片融合多视角；联合训练提升 RGB 预测质量</td>
+<td>在多项机器人学习基准上，MWMs 的任务成功率高于 RGB‑only 世界模型[3]</td>
+<td>A</td>
+<td>说明联合运动与深度预测可为机器人控制提供更丰富的感知信息，适合需要精细运动规划的场景</td>
+</tr>
+</tbody>
+</table>
+<h2>工程行动建议</h2>
+<ul>
+<li><strong>验证实验</strong>：在本实验室的标准机器人平台上复现 W‑WAM 与 Q‑VLA 的对比，使用相同预训练骨干与动作专家，记录任务成功率与推理时延。</li>
+<li><strong>落地评估</strong>：将 MWMs 部署至配备 RGB 摄像头的移动机器人，评估在真实环境中的运动精度与任务完成率，比较与传统 RGB‑only 世界模型的差异。</li>
+<li><strong>后续跟踪指标</strong>：
+<ol>
+<li>W‑WAM 与 Q‑VLA 的平均成功率、误差率、推理时延。</li>
+<li>MWMs 的 RGB 预测误差、运动预测误差、深度误差与最终任务成功率的相关性。</li>
+<li>对 FNS‑TOPSIS 框架的实验验证：在机器人任务优先级排序中测量决策时间与执行效率。</li>
+</ol>
+</li>
+</ul>
+<h2>参考资料</h2><ol class="article-reference-list"><li id="edition-1-source-1"><a href="https://doi.org/10.47836/pbs.112.12">A Correlation Coefficient-based Fermatean Neutrosophic Hypersoft Set-TOPSIS information for MAGDM in Robotics Systems</a></li><li id="edition-1-source-2"><a href="https://arxiv.org/abs/2612.41454">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></li><li id="edition-1-source-3"><a href="https://arxiv.org/abs/2612.41448">Motion World Models for Robot Control</a></li></ol></section></div><section class="growth-card" data-growth-cta><h2>有项目想法？</h2><p>可以订阅后续更新，也可以整理你的 AI 软件或智能硬件需求，发来聊聊。</p><a href="../subscribe.html">订阅 AI 精选</a> · <a href="../services.html?source=/posts/20261226-daily.html">整理开发需求</a></section></article></div></main><footer class="reading-footer"><span>VORASIO</span><nav aria-label="页脚"><a href="../subscribe.html">RSS 订阅</a><a href="../about.html">关于</a><a href="../services.html">开发咨询</a></nav><p class="reading-footer-note">由 GitHub Actions 定时采集，Groq 辅助分析。重要结论请核对原始来源。</p></footer></body></html>

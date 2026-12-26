@@ -1,5 +1,65 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-26）",
+    "date": "2026-12-26T18:12:11.710715+08:00",
+    "scheduled_at": "2026-12-26T18:00:00+08:00",
+    "rotation": "B",
+    "count": 3,
+    "url": "posts/20261226-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：具身智能与机器人。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "A Correlation Coefficient-based Fermatean Neutrosophic Hypersoft Set-TOPSIS information for MAGDM in Robotics Systems",
+          "url": "https://doi.org/10.47836/pbs.112.12",
+          "publisher": "Crossref Embodied",
+          "host": "doi.org",
+          "family": "书目索引",
+          "published": "2026-12-25T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.47836/pbs.112.12",
+          "kind": "research"
+        },
+        {
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "url": "https://arxiv.org/abs/2612.41454",
+          "publisher": "arXiv Embodied Intelligence",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-24T18:59:52+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "Motion World Models for Robot Control",
+          "url": "https://arxiv.org/abs/2612.41448",
+          "publisher": "arXiv Embodied Intelligence",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-24T18:59:23+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "robotics",
+        "source_topic": "robotics",
+        "title": "具身智能与机器人",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-24）",
     "date": "2026-12-24T18:12:08.231041+08:00",
     "scheduled_at": "2026-12-24T18:00:00+08:00",
