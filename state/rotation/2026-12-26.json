@@ -5,9 +5,68 @@
     "09": {
       "domain": "robotics",
       "cutoff": "2026-12-26T09:00:00+08:00",
-      "finished_at": "2026-12-26T09:12:16.355940+08:00",
-      "status": "analysis_rejected",
-      "attempts": 1
+      "finished_at": "2026-12-26T10:12:17.716584+08:00",
+      "status": "prepared",
+      "attempts": 2,
+      "result": {
+        "ok": true,
+        "topic": "robotics",
+        "title": "具身智能与机器人",
+        "report": "## 本期结论\n1. 在受控实验中，基于世界动作模型（W-WAM）的机器人控制在 114 项任务中赢得 62 项，且在三大基准（LIBERO、RoboTwin、RoboCasa）上整体成功率均高于视觉‑语言‑动作模型（Q-VLA）[2]。  \n2. 通过联合预测 RGB、像素运动和相对深度的 Motion World Models（MWMs）在多项机器人学习基准上实现了比仅使用 RGB 的世界模型更高的任务成功率[3]。  \n3. 采用 Fermatean neutrosophic 超软集‑TOPSIS 的多准则决策方法为机器人系统提供了更灵活的模糊不确定性建模框架，但该工作仅在理论层面给出方法与公式，未提供实验验证[1]。  \n\n\n## 逐项分析\n| 论文 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 提出 Fermatean neutrosophic 超软集（FNS）与 TOPSIS 结合的多准则决策框架 | 通过定义 μ³+ν³+η³≤2 的约束，扩展传统模糊与直觉模糊集合 | 未给出实验数据，仅在摘要中说明“在多领域已显示显著前景” | C（缺少实验细节） | 可用于机器人任务优先级排序，但需自行验证其对实际不确定性建模的有效性 |\n| [2] | 对比 WAM 与 VLA 在相同预训练骨干与动作专家下的表现 | 采用 Qwen3‑VL‑8B 与 Wan2.2‑TI2V‑5B 预训练骨干，独立训练 638 M 参数流匹配动作专家；在 LIBERO、RoboTwin、RoboCasa 及四项真实任务上评测 | W‑WAM 在 114 项任务中赢 62 项，LIBERO‑Plus 29/40，LIBERO‑Pro 32/40；在四项真实任务中完成率 78% 对 72%（无干扰）[2] | A（摘要含方法、数据及定量结果） | 证明在相同条件下，WAM 通过仅预测未来帧可提升控制性能，适合需要快速推理的机器人部署 |\n| [3] | 引入 Motion Dreamer 预测 RGB、像素运动与深度，并用 Transformer 动作专家映射到机器人动作 | 采用预训练图像‑文本‑视频扩散模型，视图切片融合多视角；联合训练提升 RGB 预测质量 | 在多项机器人学习基准上，MWMs 的任务成功率高于 RGB‑only 世界模型[3] | A | 说明联合运动与深度预测可为机器人控制提供更丰富的感知信息，适合需要精细运动规划的场景 |\n\n## 工程行动建议\n- **验证实验**：在本实验室的标准机器人平台上复现 W‑WAM 与 Q‑VLA 的对比，使用相同预训练骨干与动作专家，记录任务成功率与推理时延。  \n- **落地评估**：将 MWMs 部署至配备 RGB 摄像头的移动机器人，评估在真实环境中的运动精度与任务完成率，比较与传统 RGB‑only 世界模型的差异。  \n- **后续跟踪指标**：  \n  1. W‑WAM 与 Q‑VLA 的平均成功率、误差率、推理时延。  \n  2. MWMs 的 RGB 预测误差、运动预测误差、深度误差与最终任务成功率的相关性。  \n  3. 对 FNS‑TOPSIS 框架的实验验证：在机器人任务优先级排序中测量决策时间与执行效率。  \n\n## 参考资料\n1. A Correlation Coefficient-based Fermatean Neutrosophic Hypersoft Set-TOPSIS information for MAGDM in Robotics Systems – https://doi.org/10.47836/pbs.112.12  \n2. WAM Beats VLA on Most Tasks in a Controlled Comparison – https://arxiv.org/abs/2612.41454  \n3. Motion World Models for Robot Control – https://arxiv.org/abs/2612.41448",
+        "items": [
+          {
+            "uid": "465851615b6f76b9447e2fcf",
+            "title": "A Correlation Coefficient-based Fermatean Neutrosophic Hypersoft Set-TOPSIS information for MAGDM in Robotics Systems",
+            "url": "https://doi.org/10.47836/pbs.112.12",
+            "published": "2026-12-25T00:00:00+00:00",
+            "summary": "",
+            "source": "Crossref Embodied",
+            "kind": "research",
+            "doi": "10.47836/pbs.112.12",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.47836/pbs.112.12",
+              "url:https://doi.org/10.47836/pbs.112.12"
+            ]
+          },
+          {
+            "uid": "687a5f26c2ca864a91eeac34",
+            "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "url": "https://arxiv.org/abs/2612.41454",
+            "published": "2026-12-24T18:59:52+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.41454",
+              "url:https://arxiv.org/abs/2612.41454"
+            ]
+          },
+          {
+            "uid": "c7d21326234dbc3be9b21a2f",
+            "title": "Motion World Models for Robot Control",
+            "url": "https://arxiv.org/abs/2612.41448",
+            "published": "2026-12-24T18:59:23+00:00",
+            "summary": "",
+            "source": "arXiv Embodied Intelligence",
+            "kind": "research",
+            "doi": "",
+            "date_precision": "day",
+            "aliases": [
+              "arxiv:2612.41448",
+              "url:https://arxiv.org/abs/2612.41448"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 0
+      }
     }
   }
 }
