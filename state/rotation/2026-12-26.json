@@ -74,6 +74,13 @@
       "finished_at": "2026-12-26T14:12:13.782824+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "17": {
+      "domain": "applications",
+      "cutoff": "2026-12-26T17:00:00+08:00",
+      "finished_at": "2026-12-26T17:12:11.138786+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
     }
   }
 }
