@@ -458,6 +458,15 @@
     },
     "daily_report": {
       "ids": [
+        "465851615b6f76b9447e2fcf",
+        "doi:10.47836/pbs.112.12",
+        "url:https://doi.org/10.47836/pbs.112.12",
+        "687a5f26c2ca864a91eeac34",
+        "arxiv:2612.41454",
+        "url:https://arxiv.org/abs/2612.41454",
+        "c7d21326234dbc3be9b21a2f",
+        "arxiv:2612.41448",
+        "url:https://arxiv.org/abs/2612.41448",
         "46f372404b12331d61336557",
         "arxiv:2612.38200",
         "url:https://arxiv.org/abs/2612.38200",
@@ -606,10 +615,19 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-24T18:12:08.231041+08:00"
+      "updated_at": "2026-12-26T18:12:11.710715+08:00"
     }
   },
   "all_ids": [
+    "465851615b6f76b9447e2fcf",
+    "doi:10.47836/pbs.112.12",
+    "url:https://doi.org/10.47836/pbs.112.12",
+    "687a5f26c2ca864a91eeac34",
+    "arxiv:2612.41454",
+    "url:https://arxiv.org/abs/2612.41454",
+    "c7d21326234dbc3be9b21a2f",
+    "arxiv:2612.41448",
+    "url:https://arxiv.org/abs/2612.41448",
     "46f372404b12331d61336557",
     "arxiv:2612.38200",
     "url:https://arxiv.org/abs/2612.38200",
@@ -1150,6 +1168,9 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.47836/pbs.112.12",
+    "https://arxiv.org/abs/2612.41454",
+    "https://arxiv.org/abs/2612.41448",
     "https://arxiv.org/abs/2612.38200",
     "https://arxiv.org/abs/2612.38122",
     "https://arxiv.org/abs/2612.31092",
@@ -7014,9 +7035,54 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261226-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-26T18:12:11.710715+08:00",
+      "items": [
+        {
+          "uid": "465851615b6f76b9447e2fcf",
+          "title": "A Correlation Coefficient-based Fermatean Neutrosophic Hypersoft Set-TOPSIS information for MAGDM in Robotics Systems",
+          "url": "https://doi.org/10.47836/pbs.112.12",
+          "published": "2026-12-25T00:00:00+00:00",
+          "source": "Crossref Embodied",
+          "doi": "10.47836/pbs.112.12",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "687a5f26c2ca864a91eeac34",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "url": "https://arxiv.org/abs/2612.41454",
+          "published": "2026-12-24T18:59:52+00:00",
+          "source": "arXiv Embodied Intelligence",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "c7d21326234dbc3be9b21a2f",
+          "title": "Motion World Models for Robot Control",
+          "url": "https://arxiv.org/abs/2612.41448",
+          "published": "2026-12-24T18:59:23+00:00",
+          "source": "arXiv Embodied Intelligence",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-26": {
+      "sent_at": "2026-12-26T10:12:25.007777+00:00",
+      "url": "https://vorasio.com/posts/20261226-daily.html"
+    },
     "2026-12-24": {
       "sent_at": "2026-12-24T10:12:23.561702+00:00",
       "url": "https://vorasio.com/posts/20261224-daily.html"
