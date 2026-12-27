@@ -1,72 +1,13 @@
 {
   "day": "2026-12-27",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "infrastructure",
       "cutoff": "2026-12-27T09:00:00+08:00",
       "finished_at": "2026-12-27T10:12:20.381974+08:00",
       "status": "prepared",
-      "attempts": 2,
-      "result": {
-        "ok": true,
-        "topic": "infrastructure",
-        "title": "开发生态与产业基础",
-        "report": "## 本期结论\n1. NeuroCIM 架构通过将推理任务交给事件驱动的神经形态处理单元（NPU），显著降低了 RIS 控制单元的能耗与时延，表明神经形态硬件在可重构智能表面中的应用具有可行性与优势。[1]  \n2. NF‑BTO 三层忆阻器在 Mode II 下实现了可稳定的导电丝（CF）形成，且在交叉口仿真中达到 92.7 % 的手写识别准确率，说明多模式忆阻器可兼顾存储与计算两大需求，具备后摩尔时代的潜在价值。[2]  \n3. 在 8‑接收 Loihi 2 部署中，采用“按需发射”SNN 编码器的能耗仅为 17.7 mJ/推理，远低于 Raspberry Pi 5 的 162 mJ，显示基于稀疏事件的神经形态子系统在边缘感知任务中能实现显著能效提升。[3]  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] NeuroCIM | 将 RIS 控制循环迁移至事件驱动的 NPU，使用 SNN/SRL 进行用户位置预测 | 设计了可重构元表面、串联切换电路与物理感知 SNN 软件栈；示例性估计基于通道的用户位置预测 | 仅给出“indicative estimate”，未提供具体数值或实验结果 | C（缺乏实验细节） | 为 RIS 与神经形态控制的协同提供概念框架，提示低功耗控制路径 |\n| [2] NF‑BTO 三层忆阻器 | 提出双模式忆阻器，Mode I 形成无形成 RS，Mode II 形成 CF 以稳定电导 | 通过垂直对齐纳米复合材料制备忆阻器；测量 RS 行为、导电丝形成、非线性、异质性、循环/设备间变异、读写噪声与保持 | 交叉口仿真实现 92.7 % 手写识别准确率；未给出单个设备的功耗或时延 | B（含定性结果与仿真） | 展示多功能忆阻器在存储与计算双重角色中的可行性，为低功耗神经网络硬件提供材料路径 |\n| [3] Spikes as Needed | 用稀疏 SNN 替代 CNN 编码器，降低边缘节点能耗 | 在 10 个 OpenFWI 基准上评估重建质量；在 8‑接收 Loihi 2 上测量能耗；与 Raspberry Pi 5 进行对比 | 94.1 % 重建质量，8.5 % 平均发射率；单推理 17.7 mJ，完整节点 48 mJ | A（摘要含方法、数据及定量结果） | 证明稀疏事件驱动神经形态子系统在分布式感知中的能效优势，可直接用于无线感知网络 |\n\n## 工程行动建议\n- **验证实验**：在实际 RIS 设备上实现 NeuroCIM 架构，测量 NPU 与传统 MCU/FPGA 控制单元的功耗、时延与可靠性；在 NF‑BTO 设备上进行单元级功耗与循环寿命测试；在真实感知网络中部署 Loihi 2，记录实际通信与计算能耗。  \n- **落地评估**：评估 NeuroCIM 对移动用户可靠性提升的实际收益；评估 NF‑BTO 三层忆阻器在大规模交叉口阵列中的可扩展性与成本；评估 SNN 编码器在不同感知场景（如地震、工业监测）下的鲁棒性与能耗。  \n- **后续跟踪指标**：RIS 控制单元平均功耗（mW）、时延（µs）；忆阻器 on/off 比、非线性系数、设备间变异率；SNN 节点平均发射率、总能耗（mJ/推理）、重建质量（%）。  \n\n## 参考资料\n1. NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges, arXiv AI Hardware, https://arxiv.org/abs/2612.40393  \n2. Realizing Dual‑Mode Memristor Based on Ni 0.8 Fe 0.2‑BaTiO₃ / BaTiO₃ /Ni 0.8 Fe 0.2‑BaTiO₃ Tri‑Layer Vertically Aligned Nanocomposites, OpenAlex AI Hardware, https://doi.org/10.1002/smll.77386  \n3. Spikes as Needed: Energy‑Efficient and Noise‑Robust Distributed Neuromorphic Encoding, arXiv AI Hardware, https://arxiv.org/abs/2612.40014",
-        "items": [
-          {
-            "uid": "ee1ef99ba81c2e84a1cf520d",
-            "title": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
-            "url": "https://arxiv.org/abs/2612.40393",
-            "published": "2026-12-24T06:03:21+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.40393",
-              "url:https://arxiv.org/abs/2612.40393"
-            ]
-          },
-          {
-            "uid": "b86f52ff336515d29232e179",
-            "title": "Realizing Dual‐Mode Memristor Based on Ni 0.8 Fe 0.2 ‐ BaTiO 3 / BaTiO 3 /Ni 0.8 Fe 0.2 ‐ BaTiO 3 Tri‐Layer Vertically Aligned Nanocomposites",
-            "url": "https://doi.org/10.1002/smll.77386",
-            "published": "2026-12-24T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex AI Hardware",
-            "kind": "research",
-            "doi": "10.1002/smll.77386",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.1002/smll.77386",
-              "url:https://doi.org/10.1002/smll.77386"
-            ]
-          },
-          {
-            "uid": "081ebf572bba8ef1652b868b",
-            "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-            "url": "https://arxiv.org/abs/2612.40014",
-            "published": "2026-12-23T21:40:06+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.40014",
-              "url:https://arxiv.org/abs/2612.40014"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 2
     },
     "13": {
       "domain": "models",
@@ -84,70 +25,7 @@
     }
   },
   "sealed_at": "2026-12-27T18:12:21.666279+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-27）",
-    "url": "https://vorasio.com/posts/20261227-daily.html",
-    "created_at": "2026-12-27T18:12:21.666279+08:00",
-    "scheduled_at": "2026-12-27T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "ee1ef99ba81c2e84a1cf520d",
-        "title": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
-        "url": "https://arxiv.org/abs/2612.40393",
-        "published": "2026-12-24T06:03:21+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.40393",
-          "url:https://arxiv.org/abs/2612.40393"
-        ]
-      },
-      {
-        "uid": "b86f52ff336515d29232e179",
-        "title": "Realizing Dual‐Mode Memristor Based on Ni 0.8 Fe 0.2 ‐ BaTiO 3 / BaTiO 3 /Ni 0.8 Fe 0.2 ‐ BaTiO 3 Tri‐Layer Vertically Aligned Nanocomposites",
-        "url": "https://doi.org/10.1002/smll.77386",
-        "published": "2026-12-24T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex AI Hardware",
-        "kind": "research",
-        "doi": "10.1002/smll.77386",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.1002/smll.77386",
-          "url:https://doi.org/10.1002/smll.77386"
-        ]
-      },
-      {
-        "uid": "081ebf572bba8ef1652b868b",
-        "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-        "url": "https://arxiv.org/abs/2612.40014",
-        "published": "2026-12-23T21:40:06+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.40014",
-          "url:https://arxiv.org/abs/2612.40014"
-        ]
-      }
-    ],
-    "published_count": 3,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-27T10:12:31.589851+00:00",
-  "notification_claim": "2026-12-27T10:12:33.510711+00:00"
+  "notification_claim": "2026-12-27T10:12:33.510711+00:00",
+  "finalized_at": "2026-12-27T10:12:36.308542+00:00"
 }
