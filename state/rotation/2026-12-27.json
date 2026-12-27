@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "status": "prepared",
+  "status": "deployed",
   "slots": {
     "09": {
       "domain": "infrastructure",
@@ -147,5 +147,6 @@
     },
     "source_topic": "daily_report",
     "rotation": "B"
-  }
+  },
+  "deployed_at": "2026-12-27T10:12:31.589851+00:00"
 }
