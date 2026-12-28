@@ -1,4 +1,14 @@
 {
+  "2026-12-28:daily_report": {
+    "status": "empty_digest",
+    "updated_at": "2026-12-28T18:12:08.037306+08:00",
+    "attempts": 1
+  },
+  "2026-12-27:daily_report": {
+    "status": "published",
+    "updated_at": "2026-12-27T18:12:21.666279+08:00",
+    "attempts": 1
+  },
   "2026-12-26:daily_report": {
     "status": "published",
     "updated_at": "2026-12-26T18:12:11.710715+08:00",
