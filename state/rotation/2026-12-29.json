@@ -12,9 +12,9 @@
     "13": {
       "domain": "robotics",
       "cutoff": "2026-12-29T13:00:00+08:00",
-      "finished_at": "2026-12-29T13:12:24.790175+08:00",
+      "finished_at": "2026-12-29T14:13:06.722088+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
