@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-29",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "multimodal",
+      "cutoff": "2026-12-29T09:00:00+08:00",
+      "finished_at": "2026-12-29T09:12:14.515491+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
+    }
+  }
+}
