@@ -458,6 +458,9 @@
     },
     "daily_report": {
       "ids": [
+        "a8598690954008e3ab0b0cf8",
+        "arxiv:2612.40341",
+        "url:https://arxiv.org/abs/2612.40341",
         "ee1ef99ba81c2e84a1cf520d",
         "arxiv:2612.40393",
         "url:https://arxiv.org/abs/2612.40393",
@@ -624,10 +627,13 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-27T18:12:21.666279+08:00"
+      "updated_at": "2026-12-29T18:12:08.116879+08:00"
     }
   },
   "all_ids": [
+    "a8598690954008e3ab0b0cf8",
+    "arxiv:2612.40341",
+    "url:https://arxiv.org/abs/2612.40341",
     "ee1ef99ba81c2e84a1cf520d",
     "arxiv:2612.40393",
     "url:https://arxiv.org/abs/2612.40393",
@@ -1186,6 +1192,7 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://arxiv.org/abs/2612.40341",
     "https://arxiv.org/abs/2612.40393",
     "https://doi.org/10.1002/smll.77386",
     "https://arxiv.org/abs/2612.40014",
@@ -7138,9 +7145,34 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261229-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-29T18:12:08.116879+08:00",
+      "items": [
+        {
+          "uid": "a8598690954008e3ab0b0cf8",
+          "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+          "url": "https://arxiv.org/abs/2612.40341",
+          "published": "2026-12-23T16:28:19+00:00",
+          "source": "arXiv Hardware Reliability",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-29": {
+      "sent_at": "2026-12-29T10:12:21.119229+00:00",
+      "url": "https://vorasio.com/posts/20261229-daily.html"
+    },
     "2026-12-27": {
       "sent_at": "2026-12-27T10:12:35.186781+00:00",
       "url": "https://vorasio.com/posts/20261227-daily.html"
