@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-30",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "applications",
+      "cutoff": "2026-12-30T09:00:00+08:00",
+      "finished_at": "2026-12-30T09:12:23.414001+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
+    }
+  }
+}
