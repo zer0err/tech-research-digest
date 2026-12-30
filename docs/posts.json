@@ -1,5 +1,65 @@
 [
   {
+    "title": "VORASIO AI 日报（2026-12-30）",
+    "date": "2026-12-30T18:12:11.374753+08:00",
+    "scheduled_at": "2026-12-30T18:00:00+08:00",
+    "rotation": "B",
+    "count": 3,
+    "url": "posts/20261230-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：开发生态与产业基础。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge",
+          "url": "https://doi.org/10.58346/jowua.2026.i4.177",
+          "publisher": "OpenAlex AI Hardware",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-30T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.58346/jowua.2026.i4.177",
+          "kind": "research"
+        },
+        {
+          "title": "Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing",
+          "url": "https://doi.org/10.66710/ijersem.v2i12.5",
+          "publisher": "OpenAlex AI Hardware",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-30T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.66710/ijersem.v2i12.5",
+          "kind": "research"
+        },
+        {
+          "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
+          "url": "https://arxiv.org/abs/2612.46566",
+          "publisher": "arXiv AI Hardware",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-29T13:18:52+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "infrastructure",
+        "source_topic": "infrastructure",
+        "title": "开发生态与产业基础",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-29）",
     "date": "2026-12-29T18:12:08.116879+08:00",
     "scheduled_at": "2026-12-29T18:00:00+08:00",

@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "status": "drafting",
+  "status": "prepared",
   "slots": {
     "09": {
       "domain": "applications",
@@ -82,5 +82,70 @@
       "status": "analysis_rejected",
       "attempts": 1
     }
+  },
+  "sealed_at": "2026-12-30T18:12:11.374753+08:00",
+  "pending": {
+    "topic": "daily_report",
+    "slot": "daily_report",
+    "title": "VORASIO AI 日报（2026-12-30）",
+    "url": "https://vorasio.com/posts/20261230-daily.html",
+    "created_at": "2026-12-30T18:12:11.374753+08:00",
+    "scheduled_at": "2026-12-30T18:00:00+08:00",
+    "items": [
+      {
+        "uid": "a2593a12537e90d7d0fc238d",
+        "title": "Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge",
+        "url": "https://doi.org/10.58346/jowua.2026.i4.177",
+        "published": "2026-12-30T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex AI Hardware",
+        "kind": "research",
+        "doi": "10.58346/jowua.2026.i4.177",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.58346/jowua.2026.i4.177",
+          "url:https://doi.org/10.58346/jowua.2026.i4.177"
+        ]
+      },
+      {
+        "uid": "83e89fb43e19f83fbd64b78d",
+        "title": "Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing",
+        "url": "https://doi.org/10.66710/ijersem.v2i12.5",
+        "published": "2026-12-30T00:00:00+00:00",
+        "summary": "",
+        "source": "OpenAlex AI Hardware",
+        "kind": "research",
+        "doi": "10.66710/ijersem.v2i12.5",
+        "date_precision": "day",
+        "aliases": [
+          "doi:10.66710/ijersem.v2i12.5",
+          "url:https://doi.org/10.66710/ijersem.v2i12.5"
+        ]
+      },
+      {
+        "uid": "6c452e9078c2cff0c4dfab18",
+        "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
+        "url": "https://arxiv.org/abs/2612.46566",
+        "published": "2026-12-29T13:18:52+00:00",
+        "summary": "",
+        "source": "arXiv AI Hardware",
+        "kind": "research",
+        "doi": "",
+        "date_precision": "day",
+        "aliases": [
+          "arxiv:2612.46566",
+          "url:https://arxiv.org/abs/2612.46566"
+        ]
+      }
+    ],
+    "published_count": 3,
+    "notify": true,
+    "mode": "production",
+    "analysis": {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b"
+    },
+    "source_topic": "daily_report",
+    "rotation": "B"
   }
 }
