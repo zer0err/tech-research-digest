@@ -458,6 +458,15 @@
     },
     "daily_report": {
       "ids": [
+        "a2593a12537e90d7d0fc238d",
+        "doi:10.58346/jowua.2026.i4.177",
+        "url:https://doi.org/10.58346/jowua.2026.i4.177",
+        "83e89fb43e19f83fbd64b78d",
+        "doi:10.66710/ijersem.v2i12.5",
+        "url:https://doi.org/10.66710/ijersem.v2i12.5",
+        "6c452e9078c2cff0c4dfab18",
+        "arxiv:2612.46566",
+        "url:https://arxiv.org/abs/2612.46566",
         "a8598690954008e3ab0b0cf8",
         "arxiv:2612.40341",
         "url:https://arxiv.org/abs/2612.40341",
@@ -627,10 +636,19 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-29T18:12:08.116879+08:00"
+      "updated_at": "2026-12-30T18:12:11.374753+08:00"
     }
   },
   "all_ids": [
+    "a2593a12537e90d7d0fc238d",
+    "doi:10.58346/jowua.2026.i4.177",
+    "url:https://doi.org/10.58346/jowua.2026.i4.177",
+    "83e89fb43e19f83fbd64b78d",
+    "doi:10.66710/ijersem.v2i12.5",
+    "url:https://doi.org/10.66710/ijersem.v2i12.5",
+    "6c452e9078c2cff0c4dfab18",
+    "arxiv:2612.46566",
+    "url:https://arxiv.org/abs/2612.46566",
     "a8598690954008e3ab0b0cf8",
     "arxiv:2612.40341",
     "url:https://arxiv.org/abs/2612.40341",
@@ -1192,6 +1210,9 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.58346/jowua.2026.i4.177",
+    "https://doi.org/10.66710/ijersem.v2i12.5",
+    "https://arxiv.org/abs/2612.46566",
     "https://arxiv.org/abs/2612.40341",
     "https://arxiv.org/abs/2612.40393",
     "https://doi.org/10.1002/smll.77386",
@@ -7166,9 +7187,54 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20261230-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2026-12-30T18:12:11.374753+08:00",
+      "items": [
+        {
+          "uid": "a2593a12537e90d7d0fc238d",
+          "title": "Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge",
+          "url": "https://doi.org/10.58346/jowua.2026.i4.177",
+          "published": "2026-12-30T00:00:00+00:00",
+          "source": "OpenAlex AI Hardware",
+          "doi": "10.58346/jowua.2026.i4.177",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "83e89fb43e19f83fbd64b78d",
+          "title": "Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing",
+          "url": "https://doi.org/10.66710/ijersem.v2i12.5",
+          "published": "2026-12-30T00:00:00+00:00",
+          "source": "OpenAlex AI Hardware",
+          "doi": "10.66710/ijersem.v2i12.5",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "6c452e9078c2cff0c4dfab18",
+          "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
+          "url": "https://arxiv.org/abs/2612.46566",
+          "published": "2026-12-29T13:18:52+00:00",
+          "source": "arXiv AI Hardware",
+          "doi": "",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2026-12-30": {
+      "sent_at": "2026-12-30T10:12:26.710194+00:00",
+      "url": "https://vorasio.com/posts/20261230-daily.html"
+    },
     "2026-12-29": {
       "sent_at": "2026-12-29T10:12:21.119229+00:00",
       "url": "https://vorasio.com/posts/20261229-daily.html"

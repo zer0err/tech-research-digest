@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "applications",
@@ -14,66 +14,7 @@
       "cutoff": "2026-12-30T13:00:00+08:00",
       "finished_at": "2026-12-30T13:12:31.438365+08:00",
       "status": "prepared",
-      "attempts": 1,
-      "result": {
-        "ok": true,
-        "topic": "infrastructure",
-        "title": "开发生态与产业基础",
-        "report": "## 本期结论\n1. **事件驱动神经形态推理可显著降低边缘推理延迟**：NC‑ULLI 框架通过将事件驱动的 spike 编码器与 SNN 推理核心直接连接至 PHY‑aware 网络调度器，实现动态卸载决策，实验验证表明其在几毫秒内完成推理并降低能耗，相较于传统云端 CNN、设备端 DNN 以及现有无网络感知的神经形态平台均表现更佳 [1]。  \n2. **忆阻器基神经形态 VLSI 通过在存储与计算同一物理结构内实现内存计算，显著提升能效**：研究指出，忆阻器与 CMOS 互补集成可支持并行计算、减少数据搬移，并通过多层电导存储与可扩展交叉阵列实现可扩展性；同时，设备变异、编程精度、漏电流、互连电阻与外围电路开销是主要挑战 [2]。  \n3. **二维异质结构的电压可调谐共振传输为高频振荡器与神经形态/概率计算提供新材料平台**：MoTe₂/WSe₂ 结构在室温下实现峰值电流 2.4 nA、峰谷比 1.5，且 20 % 的峰值电流可通过 180 mV 的门控电压调节，显示出可用于高频振荡器与神经形态计算的潜力 [3]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 结合事件驱动编码器、SNN 推理核心与 PHY‑aware 调度器的 NC‑ULLI 框架 | 通过实验与三种基线（云端 CNN、设备端 DNN、无网络感知神经形态平台、ML‑based 低延迟框架）对比 | 低延迟（几毫秒）与能耗降低，实验验证 | 仅摘要给出对比，缺乏具体数值与实验环境细节 → **B** | 为边缘 AI 推理提供事件驱动、动态卸载的硬件与软件协同方案 |\n| [2] | 综述忆阻器基神经形态 VLSI 的能效与可扩展性 | 讨论忆阻器特性、交叉阵列配置、CMOS 互补集成、学习机制与多层电导存储 | 通过文献综述指出能效提升与计算准确性改进 | 仅为综述，未提供实验数据 → **C** | 指出设计方向与关键技术挑战，为后续实验提供参考 |\n| [3] | 研究 MoTe₂/WSe₂ 2D 异质结构的共振隧穿特性 | 采用 MBE 与 CVD 合成，电学表征得到峰值电流 2.4 nA、PVR 1.5，门控调节 20 % 峰值电流与 180 mV 峰值电压位移 | 具体电流与电压数值，门控可调性 | 仅提供单一实验结果，缺乏功耗、频率等指标 → **B** | 为高频振荡器与神经形态/概率计算提供材料与器件设计依据 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 NC‑ULLI 框架，在真实无线网络环境下测量推理延迟、能耗与动态卸载决策准确性，记录不同信道状态下的性能曲线。  \n  - 在忆阻器 VLSI 原型上实现交叉阵列，评估设备变异对推理准确率与功耗的影响，测量漏电流与互连电阻对整体能效的贡献。  \n  - 对 MoTe₂/WSe₂ 结构进行高频测量，评估其在振荡器或概率计算单元中的工作频率与功耗。  \n- **落地评估**  \n  - 在工业机器人或 AR/VR 设备中部署 NC‑ULLI，比较与传统云端推理的延迟与能耗差异。  \n  - 将忆阻器 VLSI 与现有 CMOS 系统集成，评估整体系统的可扩展性与成本。  \n  - 将 2D 异质结构集成至振荡器电路，验证其在实际振荡器中的频率稳定性与功耗。  \n- **后续跟踪指标**  \n  - NC‑ULLI：平均推理延迟、能耗/推理、动态卸载成功率。  \n  - 忆阻器 VLSI：设备可靠性（失效率）、推理准确率、功耗/计算比。  \n  - 2D 异质结构：峰谷比、峰值电流、门控调节范围、频率漂移。  \n\n## 参考资料\n1. Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge – https://doi.org/10.58346/jowua.2026.i4.177  \n2. Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing – https://doi.org/10.66710/ijersem.v2i12.5  \n3. Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature – https://arxiv.org/abs/2612.46566",
-        "items": [
-          {
-            "uid": "a2593a12537e90d7d0fc238d",
-            "title": "Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge",
-            "url": "https://doi.org/10.58346/jowua.2026.i4.177",
-            "published": "2026-12-30T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex AI Hardware",
-            "kind": "research",
-            "doi": "10.58346/jowua.2026.i4.177",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.58346/jowua.2026.i4.177",
-              "url:https://doi.org/10.58346/jowua.2026.i4.177"
-            ]
-          },
-          {
-            "uid": "83e89fb43e19f83fbd64b78d",
-            "title": "Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing",
-            "url": "https://doi.org/10.66710/ijersem.v2i12.5",
-            "published": "2026-12-30T00:00:00+00:00",
-            "summary": "",
-            "source": "OpenAlex AI Hardware",
-            "kind": "research",
-            "doi": "10.66710/ijersem.v2i12.5",
-            "date_precision": "day",
-            "aliases": [
-              "doi:10.66710/ijersem.v2i12.5",
-              "url:https://doi.org/10.66710/ijersem.v2i12.5"
-            ]
-          },
-          {
-            "uid": "6c452e9078c2cff0c4dfab18",
-            "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
-            "url": "https://arxiv.org/abs/2612.46566",
-            "published": "2026-12-29T13:18:52+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.46566",
-              "url:https://arxiv.org/abs/2612.46566"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 1
     },
     "17": {
       "domain": "models",
@@ -84,70 +25,7 @@
     }
   },
   "sealed_at": "2026-12-30T18:12:11.374753+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2026-12-30）",
-    "url": "https://vorasio.com/posts/20261230-daily.html",
-    "created_at": "2026-12-30T18:12:11.374753+08:00",
-    "scheduled_at": "2026-12-30T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "a2593a12537e90d7d0fc238d",
-        "title": "Neuromorphic Computing Assisted Ultra-Low-Latency Inference at the Wireless Network Edge",
-        "url": "https://doi.org/10.58346/jowua.2026.i4.177",
-        "published": "2026-12-30T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex AI Hardware",
-        "kind": "research",
-        "doi": "10.58346/jowua.2026.i4.177",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.58346/jowua.2026.i4.177",
-          "url:https://doi.org/10.58346/jowua.2026.i4.177"
-        ]
-      },
-      {
-        "uid": "83e89fb43e19f83fbd64b78d",
-        "title": "Emerging Memristor-Based Neuromorphic VLSI Architectures for Energy-Efficient In-Memory Computing",
-        "url": "https://doi.org/10.66710/ijersem.v2i12.5",
-        "published": "2026-12-30T00:00:00+00:00",
-        "summary": "",
-        "source": "OpenAlex AI Hardware",
-        "kind": "research",
-        "doi": "10.66710/ijersem.v2i12.5",
-        "date_precision": "day",
-        "aliases": [
-          "doi:10.66710/ijersem.v2i12.5",
-          "url:https://doi.org/10.66710/ijersem.v2i12.5"
-        ]
-      },
-      {
-        "uid": "6c452e9078c2cff0c4dfab18",
-        "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
-        "url": "https://arxiv.org/abs/2612.46566",
-        "published": "2026-12-29T13:18:52+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.46566",
-          "url:https://arxiv.org/abs/2612.46566"
-        ]
-      }
-    ],
-    "published_count": 3,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2026-12-30T10:12:22.449655+00:00",
-  "notification_claim": "2026-12-30T10:12:24.475841+00:00"
+  "notification_claim": "2026-12-30T10:12:24.475841+00:00",
+  "finalized_at": "2026-12-30T10:12:27.613022+00:00"
 }
