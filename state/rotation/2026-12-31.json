@@ -8,6 +8,13 @@
       "finished_at": "2026-12-31T10:12:19.650689+08:00",
       "status": "analysis_rejected",
       "attempts": 2
+    },
+    "13": {
+      "domain": "inference",
+      "cutoff": "2026-12-31T13:00:00+08:00",
+      "finished_at": "2026-12-31T13:12:52.074018+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
     }
   }
 }
