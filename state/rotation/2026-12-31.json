@@ -5,9 +5,9 @@
     "09": {
       "domain": "training",
       "cutoff": "2026-12-31T09:00:00+08:00",
-      "finished_at": "2026-12-31T09:12:41.960774+08:00",
+      "finished_at": "2026-12-31T10:12:19.650689+08:00",
       "status": "analysis_rejected",
-      "attempts": 1
+      "attempts": 2
     }
   }
 }
