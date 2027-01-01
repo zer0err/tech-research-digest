@@ -1,5 +1,54 @@
 [
   {
+    "title": "VORASIO AI 日报（2027-01-01）",
+    "date": "2027-01-01T18:12:06.999541+08:00",
+    "scheduled_at": "2027-01-01T18:00:00+08:00",
+    "rotation": "B",
+    "count": 2,
+    "url": "posts/20270101-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：多模态生成与交互。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "Mechanisms for using artificial intelligence tools on Arabic YouTube channels: A comparative analytical study of the Al-Jazeera and Azhari channels",
+          "url": "https://doi.org/10.58256/h3m0m858",
+          "publisher": "OpenAlex Multimodal",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2027-01-01T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.58256/h3m0m858",
+          "kind": "research"
+        },
+        {
+          "title": "PedaGoVision AI: An AI-Driven Teaching Intelligence and Performance Analytics System",
+          "url": "https://doi.org/10.22214/ijraset.2026.86105",
+          "publisher": "OpenAlex Multimodal",
+          "host": "doi.org",
+          "family": "论文/预印本",
+          "published": "2026-12-31T00:00:00+00:00",
+          "date_precision": "day",
+          "doi": "10.22214/ijraset.2026.86105",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "multimodal",
+        "source_topic": "multimodal",
+        "title": "多模态生成与交互",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2026-12-30）",
     "date": "2026-12-30T18:12:11.374753+08:00",
     "scheduled_at": "2026-12-30T18:00:00+08:00",
