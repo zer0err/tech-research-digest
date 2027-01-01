@@ -458,6 +458,12 @@
     },
     "daily_report": {
       "ids": [
+        "665aa5f4679313c8dab69d07",
+        "doi:10.58256/h3m0m858",
+        "url:https://doi.org/10.58256/h3m0m858",
+        "48264c985ee8659caef8e2a8",
+        "doi:10.22214/ijraset.2026.86105",
+        "url:https://doi.org/10.22214/ijraset.2026.86105",
         "a2593a12537e90d7d0fc238d",
         "doi:10.58346/jowua.2026.i4.177",
         "url:https://doi.org/10.58346/jowua.2026.i4.177",
@@ -636,10 +642,16 @@
         "doi:10.1201/9781042054305-97",
         "url:https://doi.org/10.1201/9781042054305-97"
       ],
-      "updated_at": "2026-12-30T18:12:11.374753+08:00"
+      "updated_at": "2027-01-01T18:12:06.999541+08:00"
     }
   },
   "all_ids": [
+    "665aa5f4679313c8dab69d07",
+    "doi:10.58256/h3m0m858",
+    "url:https://doi.org/10.58256/h3m0m858",
+    "48264c985ee8659caef8e2a8",
+    "doi:10.22214/ijraset.2026.86105",
+    "url:https://doi.org/10.22214/ijraset.2026.86105",
     "a2593a12537e90d7d0fc238d",
     "doi:10.58346/jowua.2026.i4.177",
     "url:https://doi.org/10.58346/jowua.2026.i4.177",
@@ -1210,6 +1222,8 @@
     "fe0903755f1ec81fb4fd8f3d"
   ],
   "all_urls": [
+    "https://doi.org/10.58256/h3m0m858",
+    "https://doi.org/10.22214/ijraset.2026.86105",
     "https://doi.org/10.58346/jowua.2026.i4.177",
     "https://doi.org/10.66710/ijersem.v2i12.5",
     "https://arxiv.org/abs/2612.46566",
@@ -7228,9 +7242,44 @@
         "provider": "Groq",
         "model": "openai/gpt-oss-20b"
       }
+    },
+    "https://vorasio.com/posts/20270101-daily.html": {
+      "topic": "daily_report",
+      "source_topic": "daily_report",
+      "created_at": "2027-01-01T18:12:06.999541+08:00",
+      "items": [
+        {
+          "uid": "665aa5f4679313c8dab69d07",
+          "title": "Mechanisms for using artificial intelligence tools on Arabic YouTube channels: A comparative analytical study of the Al-Jazeera and Azhari channels",
+          "url": "https://doi.org/10.58256/h3m0m858",
+          "published": "2027-01-01T00:00:00+00:00",
+          "source": "OpenAlex Multimodal",
+          "doi": "10.58256/h3m0m858",
+          "kind": "research",
+          "date_precision": "day"
+        },
+        {
+          "uid": "48264c985ee8659caef8e2a8",
+          "title": "PedaGoVision AI: An AI-Driven Teaching Intelligence and Performance Analytics System",
+          "url": "https://doi.org/10.22214/ijraset.2026.86105",
+          "published": "2026-12-31T00:00:00+00:00",
+          "source": "OpenAlex Multimodal",
+          "doi": "10.22214/ijraset.2026.86105",
+          "kind": "research",
+          "date_precision": "day"
+        }
+      ],
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      }
     }
   },
   "daily_notifications": {
+    "2027-01-01": {
+      "sent_at": "2027-01-01T10:12:22.925212+00:00",
+      "url": "https://vorasio.com/posts/20270101-daily.html"
+    },
     "2026-12-30": {
       "sent_at": "2026-12-30T10:12:26.710194+00:00",
       "url": "https://vorasio.com/posts/20261230-daily.html"
