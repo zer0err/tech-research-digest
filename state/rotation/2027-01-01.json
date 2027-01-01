@@ -1,6 +1,6 @@
 {
   "day": "2027-01-01",
-  "status": "prepared",
+  "status": "deployed",
   "slots": {
     "09": {
       "domain": "knowledge",
@@ -117,5 +117,6 @@
     },
     "source_topic": "daily_report",
     "rotation": "B"
-  }
+  },
+  "deployed_at": "2027-01-01T10:12:17.956241+00:00"
 }
