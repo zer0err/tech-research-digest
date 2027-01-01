@@ -8,6 +8,57 @@
       "finished_at": "2027-01-01T09:12:47.995084+08:00",
       "status": "no_matching_in_window",
       "attempts": 1
+    },
+    "13": {
+      "domain": "multimodal",
+      "cutoff": "2027-01-01T13:00:00+08:00",
+      "finished_at": "2027-01-01T13:13:10.706767+08:00",
+      "status": "prepared",
+      "attempts": 1,
+      "result": {
+        "ok": true,
+        "topic": "multimodal",
+        "title": "多模态生成与交互",
+        "report": "## 本期结论\n2. Al‑Jazeera 与 Azhari 两个阿拉伯 YouTube 频道在 AI 工具使用频率相近（约 29%），但功能侧重点不同：Al‑Jazeera 侧重技术与视觉处理（29.13%），Azhari 侧重自动化叙事（31.76%）[1]。  \n3. 公开披露 AI 使用率差异显著，Al‑Jazeera 为 35.80%，Azhari 为 21.05%，提示不同频道对透明度的重视程度不同[1]。  \n4. PedaGoVision AI 方案虽未给出完整实验数据，但其架构涵盖视频、音频多模态处理、计算机视觉与语音识别，预示教育场景中可实现实时教学绩效分析的技术路径[2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] | 对比分析阿拉伯 YouTube 频道 AI 工具使用模式 | 205 条视频（111 Al‑Jazeera，94 Azhari），内容按关键词分类，采用定量与定性混合研究设计 | 统计结果：图像生成占 29.4%/29%，技术/视觉处理 29.13%，自动化叙事 31.76%，AI 使用披露率 35.80%/21.05%[1] | 仅提供统计比例，缺乏对工具性能或质量指标的定量评估；未说明样本选择偏倚或视频时长等控制变量[1] | 对于视频制作团队，可参考不同 AI 功能的使用比例，评估工具投入与内容类型的匹配度 |\n| [2] | 提出 PedaGoVision AI 教学绩效分析系统框架 | 方案描述包括数据采集、视频音频处理、计算机视觉、语音识别、课程对齐与分析；未给出实验数据[2] | 仅示例图表，未提供真实实验结果或指标（如准确率、延迟）[2] | 证据等级 C：缺乏实验细节与定量结果；架构描述为主张，未验证性能 | 为教育技术实现提供可行的多模态处理思路，需进一步实验验证其可用性与性能 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对于 [1] 的结论，可在自有视频制作流程中记录 AI 工具使用频率与功能分布，采用相同的关键词分类与统计方法，验证不同频道或内容类型的差异。  \n  - 对于 [2]，建议搭建原型系统，采集课堂视频与音频，使用公开的计算机视觉与语音识别模型，评估教学绩效指标（如学生参与度、讲师表达清晰度）与系统生成报告的相关性。  \n- **落地评估**  \n  - 评估 AI 工具对视频质量的影响时，应引入客观指标（如画面清晰度、字幕准确率）与主观评估（观众满意度调查）。  \n  - 对教育系统，需测量实时处理延迟、资源占用与教师/学生的可用性反馈。  \n- **后续跟踪指标**  \n  - 监测 AI 使用披露率与观众信任度的关联。  \n  - 对 PedaGoVision AI，跟踪模型准确率、误报率以及教师对反馈报告的采纳率。  \n\n## 参考资料\n1. Mechanisms for using artificial intelligence tools on Arabic YouTube channels: A comparative analytical study of the Al‑Jazeera and Azhari channels. https://doi.org/10.58256/h3m0m858  \n2. PedaGoVision AI: An AI-Driven Teaching Intelligence and Performance Analytics System. https://doi.org/10.22214/ijraset.2026.86105",
+        "items": [
+          {
+            "uid": "665aa5f4679313c8dab69d07",
+            "title": "Mechanisms for using artificial intelligence tools on Arabic YouTube channels: A comparative analytical study of the Al-Jazeera and Azhari channels",
+            "url": "https://doi.org/10.58256/h3m0m858",
+            "published": "2027-01-01T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Multimodal",
+            "kind": "research",
+            "doi": "10.58256/h3m0m858",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.58256/h3m0m858",
+              "url:https://doi.org/10.58256/h3m0m858"
+            ]
+          },
+          {
+            "uid": "48264c985ee8659caef8e2a8",
+            "title": "PedaGoVision AI: An AI-Driven Teaching Intelligence and Performance Analytics System",
+            "url": "https://doi.org/10.22214/ijraset.2026.86105",
+            "published": "2026-12-31T00:00:00+00:00",
+            "summary": "",
+            "source": "OpenAlex Multimodal",
+            "kind": "research",
+            "doi": "10.22214/ijraset.2026.86105",
+            "date_precision": "day",
+            "aliases": [
+              "doi:10.22214/ijraset.2026.86105",
+              "url:https://doi.org/10.22214/ijraset.2026.86105"
+            ]
+          }
+        ],
+        "analysis": {
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b"
+        },
+        "reason": "prepared",
+        "sources_failed": 1
+      }
     }
   }
 }
