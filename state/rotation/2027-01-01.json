@@ -1,0 +1,13 @@
+{
+  "day": "2027-01-01",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "knowledge",
+      "cutoff": "2027-01-01T09:00:00+08:00",
+      "finished_at": "2027-01-01T09:12:47.995084+08:00",
+      "status": "no_matching_in_window",
+      "attempts": 1
+    }
+  }
+}
