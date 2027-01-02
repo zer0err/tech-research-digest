@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "status": "deployed",
+  "status": "finalized",
   "slots": {
     "09": {
       "domain": "evaluation",
@@ -21,103 +21,11 @@
       "cutoff": "2027-01-02T17:00:00+08:00",
       "finished_at": "2027-01-02T17:12:07.161929+08:00",
       "status": "prepared",
-      "attempts": 1,
-      "result": {
-        "ok": true,
-        "topic": "infrastructure",
-        "title": "开发生态与产业基础",
-        "report": "## 本期结论\n1. P‑SpikeDTA 在 Davis 与 KIBA 数据集上，单时间步配置下的预测性能与软件‑仅推理相当，且在未见实体设置下保持可靠泛化能力[1]。  \n2. DFB‑SA 激活层在中间图表示上实现 100 % 与 98.34 % 的准确率，表明光学激活可在图神经网络中实现高精度中间层推理[1]。  \n3. 估计的 DFB‑SA 激活能耗为 242.45 µJ/样本（Davis）与 176.08 µJ/样本（KIBA），显示光学硬件在能耗方面具备潜在优势[1]。  \n4. Sp‑AIF 框架通过自监督、编码器‑仅联合嵌入学习实现主动推理，且不依赖生成模型，暗示可在脉冲传输环境下构建更轻量级的认知控制系统[2]。  \n\n\n## 逐项分析\n| 资料 | 核心贡献 | 方法与数据 | 性能证据 | 局限与证据等级 | 工程意义 |\n|------|----------|------------|----------|----------------|----------|\n| [1] P‑SpikeDTA | 将光学激活层嵌入图神经网络，实现药物‑靶点亲和力预测 | 采用 DFB‑SA 激光器实现中间图表示激活；使用 Enhanced GraphDTA 作为骨干网络；在 Davis 与 KIBA 数据集上评估 | 预测性能与软件‑仅推理相当；激活准确率 100 % / 98.34 %；能耗 242.45 µJ/样本（Davis）/176.08 µJ/样本（KIBA）[1] | 仅报告中间层激活与能耗，未给出完整推理链的能耗或延迟；未说明硬件规模与可扩展性【C】 | 证明光学激活可在药物发现工作流中替代传统 CPU/GPU 中间层，降低能耗；为光学神经网络在实际化学计算中的落地提供实验依据 |\n| [2] Sp‑AIF | 通过自监督编码器‑仅学习实现脉冲主动推理 | 采用 surrogate gradient‑descent 训练脉冲神经网络；在 Mujoco 物理仿真平台上验证 | 仅摘要中提及“有效性”，未给出定量指标或对比基准【C】 | 缺乏实验细节与性能数据，难以评估其在实际硬件上的可行性；未说明能耗或延迟 | 若验证成功，可为低功耗嵌入式主动控制提供新思路，但需进一步实验支持 |\n\n## 工程行动建议\n- **验证实验**  \n  - 对 P‑SpikeDTA，复现 DFB‑SA 激活层在不同图规模下的准确率与能耗；测量完整推理链的延迟与功耗。  \n  - 对 Sp‑AIF，搭建基于现有脉冲硬件（如 Intel Loihi 或 SpiNNaker）的实验平台，评估自监督编码器‑仅学习在 Mujoco 任务中的收敛速度、准确率与能耗。  \n- **落地评估**  \n  - 评估光学激活层在药物筛选流水线中的集成成本、维护难度与可扩展性。  \n  - 对 Sp‑AIF，分析其在嵌入式机器人或 IoT 设备中的部署可行性，尤其是功耗与实时性。  \n- **后续跟踪指标**  \n  - P‑SpikeDTA：激活层能耗占总能耗比例、推理延迟、硬件利用率。  \n  - Sp‑AIF：自监督学习的收敛步数、任务完成率、能耗与延迟。  \n\n## 参考资料\n1. P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction – https://arxiv.org/abs/2612.50174  \n2. Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning – https://arxiv.org/abs/2612.49355",
-        "items": [
-          {
-            "uid": "069f0bfcbb2de302f78b22ee",
-            "title": "P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction",
-            "url": "https://arxiv.org/abs/2612.50174",
-            "published": "2026-12-31T10:11:40+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.50174",
-              "url:https://arxiv.org/abs/2612.50174"
-            ]
-          },
-          {
-            "uid": "f845f9fbeb6bf7125e4ce1ff",
-            "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
-            "url": "https://arxiv.org/abs/2612.49355",
-            "published": "2026-12-30T21:07:04+00:00",
-            "summary": "",
-            "source": "arXiv AI Hardware",
-            "kind": "research",
-            "doi": "",
-            "date_precision": "day",
-            "aliases": [
-              "arxiv:2612.49355",
-              "url:https://arxiv.org/abs/2612.49355"
-            ]
-          }
-        ],
-        "analysis": {
-          "provider": "Groq",
-          "model": "openai/gpt-oss-20b"
-        },
-        "reason": "prepared",
-        "sources_failed": 0
-      }
+      "attempts": 1
     }
   },
   "sealed_at": "2027-01-02T18:12:03.299005+08:00",
-  "pending": {
-    "topic": "daily_report",
-    "slot": "daily_report",
-    "title": "VORASIO AI 日报（2027-01-02）",
-    "url": "https://vorasio.com/posts/20270102-daily.html",
-    "created_at": "2027-01-02T18:12:03.299005+08:00",
-    "scheduled_at": "2027-01-02T18:00:00+08:00",
-    "items": [
-      {
-        "uid": "069f0bfcbb2de302f78b22ee",
-        "title": "P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction",
-        "url": "https://arxiv.org/abs/2612.50174",
-        "published": "2026-12-31T10:11:40+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.50174",
-          "url:https://arxiv.org/abs/2612.50174"
-        ]
-      },
-      {
-        "uid": "f845f9fbeb6bf7125e4ce1ff",
-        "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
-        "url": "https://arxiv.org/abs/2612.49355",
-        "published": "2026-12-30T21:07:04+00:00",
-        "summary": "",
-        "source": "arXiv AI Hardware",
-        "kind": "research",
-        "doi": "",
-        "date_precision": "day",
-        "aliases": [
-          "arxiv:2612.49355",
-          "url:https://arxiv.org/abs/2612.49355"
-        ]
-      }
-    ],
-    "published_count": 2,
-    "notify": true,
-    "mode": "production",
-    "analysis": {
-      "provider": "Groq",
-      "model": "openai/gpt-oss-20b"
-    },
-    "source_topic": "daily_report",
-    "rotation": "B"
-  },
   "deployed_at": "2027-01-02T10:12:13.093263+00:00",
-  "notification_claim": "2027-01-02T10:12:14.717448+00:00"
+  "notification_claim": "2027-01-02T10:12:14.717448+00:00",
+  "finalized_at": "2027-01-02T10:12:17.766033+00:00"
 }
