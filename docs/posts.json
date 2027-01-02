@@ -1,5 +1,54 @@
 [
   {
+    "title": "VORASIO AI 日报（2027-01-02）",
+    "date": "2027-01-02T18:12:03.299005+08:00",
+    "scheduled_at": "2027-01-02T18:00:00+08:00",
+    "rotation": "B",
+    "count": 2,
+    "url": "posts/20270102-daily.html",
+    "topic": "daily_report",
+    "status": "published",
+    "summary": "本期收录：开发生态与产业基础。按领域查看简报与原始来源。",
+    "provenance": {
+      "analysis": {
+        "provider": "Groq",
+        "model": "openai/gpt-oss-20b"
+      },
+      "sources": [
+        {
+          "title": "P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction",
+          "url": "https://arxiv.org/abs/2612.50174",
+          "publisher": "arXiv AI Hardware",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-31T10:11:40+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        },
+        {
+          "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+          "url": "https://arxiv.org/abs/2612.49355",
+          "publisher": "arXiv AI Hardware",
+          "host": "arxiv.org",
+          "family": "论文/预印本",
+          "published": "2026-12-30T21:07:04+00:00",
+          "date_precision": "day",
+          "doi": "",
+          "kind": "research"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "topic": "infrastructure",
+        "source_topic": "infrastructure",
+        "title": "开发生态与产业基础",
+        "anchor": "edition-1"
+      }
+    ]
+  },
+  {
     "title": "VORASIO AI 日报（2027-01-01）",
     "date": "2027-01-01T18:12:06.999541+08:00",
     "scheduled_at": "2027-01-01T18:00:00+08:00",
