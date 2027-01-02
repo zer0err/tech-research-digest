@@ -1,0 +1,13 @@
+{
+  "day": "2027-01-02",
+  "status": "drafting",
+  "slots": {
+    "09": {
+      "domain": "evaluation",
+      "cutoff": "2027-01-02T09:00:00+08:00",
+      "finished_at": "2027-01-02T09:12:10.668060+08:00",
+      "status": "analysis_rejected",
+      "attempts": 1
+    }
+  }
+}
